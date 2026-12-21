@@ -1,0 +1,219 @@
+/* Ana gösterim (reference.css .hero …). Tailwind'le ifade edilemeyen kısımlar: çok katmanlı örtü, söz kartı camı ve hızlı erişim şeridi.
+   Koyu tonlar tema belirteçleriyle; mantıksal yönler. Telefon öntanımlı; ≥701 px tablet/masaüstü; ≥1101 px geniş. */
+
+/* .hero::before — örtü. --hero-overlay-k = Görünüm ve düzen → örtü koyuluğu / 60 (60'ta tasarımın aynısı); --hero-fade = alt geçiş rengi
+   (ilk görünür bölümün zemini; reference.css'teki var(--night-2) yerine). Telefonda dikey örtü; ≥701 px soldan (RTL'de sağdan) koyulaşan örtü. */
+.hero-ort {
+  --k: var(--hero-overlay-k, 1);
+  background: linear-gradient(
+    180deg,
+    rgb(var(--overlay-top-rgb) / 0.55) 0%,
+    rgb(var(--overlay-top-rgb) / min(1, calc(0.25 * var(--k)))) 28%,
+    rgb(var(--overlay-top-rgb) / min(1, calc(0.6 * var(--k)))) 58%,
+    var(--hero-fade, var(--color-night-2)) 100%
+  );
+}
+@media (min-width: 701px) {
+  .hero-ort {
+    --hero-yon: 90deg;
+    background:
+      linear-gradient(
+        var(--hero-yon),
+        rgb(var(--overlay-rgb) / min(1, calc(0.84 * var(--k)))) 0%,
+        rgb(var(--overlay-rgb) / min(1, calc(0.64 * var(--k)))) 30%,
+        rgb(var(--overlay-rgb) / min(1, calc(0.16 * var(--k)))) 56%,
+        rgb(var(--overlay-rgb) / 0) 72%
+      ),
+      linear-gradient(180deg, rgb(var(--overlay-top-rgb) / 0.6) 0%, rgb(var(--overlay-top-rgb) / 0) 24%),
+      linear-gradient(
+        0deg,
+        var(--hero-fade, var(--color-night-2)) 0%,
+        color-mix(in srgb, var(--hero-fade, var(--color-night-2)) 0%, transparent) 34%
+      );
+  }
+  [dir='rtl'] .hero-ort {
+    --hero-yon: 270deg;
+  }
+}
+
+/* Not: `backdrop-filter` yalnızca öneksiz yazılır; lightningcss -webkit- önekini kendisi ekler (ikisi birlikte yazılınca öneksiz olan siliniyordu).
+   .qcard — söz kartı camı; renkler --qcard-* (Gün batımı açık cam, Mavi saat koyu cam; design/temalar.css) */
+.hero-soz {
+  border-radius: 24px;
+  padding: 34px 34px 24px;
+  background: var(--qcard-bg);
+  border: 1px solid var(--qcard-border);
+  backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: var(--qcard-shadow);
+  color: var(--qcard-text);
+}
+.hero-soz__isaret {
+  display: block;
+  height: 34px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 76px;
+  line-height: 0.9;
+  color: var(--qcard-mark);
+}
+.hero-soz__kaynak {
+  display: block;
+  margin-top: 18px;
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--qcard-cite);
+}
+.hero-soz__alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--qcard-rule);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--qcard-foot);
+}
+
+/* .panel — hızlı erişim şeridi. Telefon: yatay kaydırılan ayrı kartlar (152 px). ≥701 px: tek cam şerit (2 sütun); ≥1101 px: 4 sütun. */
+.hero-hizli {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin-inline: -20px;
+  padding: 2px 20px 6px;
+  scroll-padding-inline: 20px;
+  scrollbar-width: none;
+}
+.hero-hizli::-webkit-scrollbar {
+  display: none;
+}
+.hero-hizli__oge {
+  position: relative;
+  display: flex;
+  flex: 0 0 152px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--color-hero) 58%, transparent); /* reference.css rgba(10,17,14,.58) */
+  border: 1px solid rgb(255 255 255 / 0.16);
+  backdrop-filter: blur(14px);
+  scroll-snap-align: start;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+.hero-hizli__oge b {
+  display: block;
+  font: 600 15px/1.25 var(--font-sans);
+  overflow-wrap: anywhere;
+}
+.hero-hizli__oge small {
+  display: none;
+  margin-top: 5px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: rgb(255 255 255 / 0.76);
+  overflow-wrap: anywhere;
+}
+.hero-hizli__simge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.07);
+  border: 1px solid rgb(255 255 255 / 0.15);
+  color: var(--color-gold);
+}
+.hero-hizli__simge .ico {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.5;
+}
+.hero-hizli__metin {
+  min-width: 0;
+}
+
+@media (min-width: 701px) {
+  .hero-hizli {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    overflow: hidden;
+    scroll-snap-type: none;
+    margin-inline: 0;
+    padding: 0;
+    border-radius: 24px;
+    background: color-mix(in srgb, var(--color-night) 62%, transparent); /* reference.css rgba(14,24,20,.62) */
+    border: 1px solid rgb(255 255 255 / 0.16);
+    backdrop-filter: blur(16px) saturate(130%);
+    box-shadow:
+      0 30px 70px rgb(0 0 0 / 0.4),
+      inset 0 1px 0 rgb(255 255 255 / 0.08);
+  }
+  .hero-hizli__oge {
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    padding: 30px 28px;
+    border-radius: 0;
+    background: none;
+    border: 0;
+    backdrop-filter: none;
+  }
+  .hero-hizli__oge:hover {
+    background: rgb(255 255 255 / 0.05);
+  }
+  .hero-hizli__oge + .hero-hizli__oge::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 28px;
+    bottom: 28px;
+    width: 1px;
+    background: rgb(255 255 255 / 0.14);
+  }
+  .hero-hizli__oge:nth-child(3)::before {
+    display: none;
+  }
+  .hero-hizli__oge:nth-child(n + 3) {
+    border-top: 1px solid rgb(255 255 255 / 0.12);
+  }
+  .hero-hizli__oge b {
+    font-size: 19px;
+  }
+  .hero-hizli__oge small {
+    display: block;
+  }
+  .hero-hizli__simge {
+    width: 58px;
+    height: 58px;
+  }
+  .hero-hizli__simge .ico {
+    width: 26px;
+    height: 26px;
+  }
+}
+@media (min-width: 1101px) {
+  .hero-hizli {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .hero-hizli__oge:nth-child(3)::before {
+    display: block;
+  }
+  .hero-hizli__oge:nth-child(n + 3) {
+    border-top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-hizli__oge {
+    transition: none;
+  }
+}

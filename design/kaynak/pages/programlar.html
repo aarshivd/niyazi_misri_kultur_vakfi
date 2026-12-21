@@ -1,0 +1,123 @@
+<section class="phero">
+<div class="phero-bg bg-prog" role="img" aria-label="Konferans salonunda ders dinleyen topluluk"></div>
+<div class="wrap">
+<nav class="crumb" aria-label="Sayfa yolu"><a href="@@L_HOME@@">Ana Sayfa</a><svg class="ico"><use href="#i-right"></use></svg><span aria-current="page">Programlar</span></nav>
+<p class="eyebrow">DERSLER VE PROGRAMLAR</p>
+<h1>Programlar</h1>
+<p class="lead">Malatya'nın merkez, ilçe ve köylerinde düzenlenen haftalık, aylık ve dönemlik derslerimizi inceleyin; size en uygun dersi bulun.</p>
+</div>
+</section>
+
+<div class="pbar">
+<div class="wrap">
+<div class="seg" role="group" aria-label="Program dönemi">
+<sc-for list="{{periods}}" as="p" hint-placeholder-count="3">
+<button type="button" class="{{p.cls}}" aria-pressed="{{p.pressed}}" onClick="{{p.pick}}">{{p.label}}</button>
+</sc-for>
+</div>
+<div class="chips" role="group" aria-label="Ders türü">
+<sc-for list="{{types}}" as="t" hint-placeholder-count="5">
+<button type="button" class="{{t.cls}}" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}">{{t.label}}</button>
+</sc-for>
+</div>
+<span class="grow1"></span>
+<label class="sel"><svg class="ico"><use href="#i-pin"></use></svg><select aria-label="İlçe seçin" onChange="{{pickDist}}"><option value="tumu">Tüm ilçeler</option>
+<sc-for list="{{distOpts}}" as="o" hint-placeholder-count="13"><option value="{{o.id}}">{{o.label}}</option></sc-for>
+</select><svg class="ico"><use href="#i-down"></use></svg></label>
+</div>
+</div>
+
+<section class="sec dark" style="padding-top:36px">
+<div class="wrap">
+<div class="calhd">
+<p class="cap"><svg class="ico"><use href="#i-cal"></use></svg>{{periodLabel}}</p>
+<div class="seg vsw" role="group" aria-label="Görünüm">
+<sc-for list="{{views}}" as="v" hint-placeholder-count="2">
+<button type="button" class="{{v.cls}}" aria-pressed="{{v.pressed}}" onClick="{{v.pick}}">{{v.label}}</button>
+</sc-for>
+</div>
+</div>
+<sc-if value="{{showCal}}" hint-placeholder-val="{{true}}">
+<div class="wk">
+<sc-for list="{{week}}" as="d" hint-placeholder-count="7">
+<div class="{{d.cls}}">
+<div class="wh"><b>{{d.long}}</b><span>{{d.date}}</span></div>
+<sc-if value="{{d.holiday}}" hint-placeholder-val="{{false}}"><span class="hol"><b>CUMHURİYET BAYRAMI</b>Mahalle dersleri cuma gününe alındı</span></sc-if>
+<sc-for list="{{d.items}}" as="l" hint-placeholder-count="1">
+<button type="button" class="lb" onClick="{{l.open}}"><span class="{{l.tcls}}">{{l.tag}}</span><span class="t">{{l.time}}</span><span class="n">{{l.title}}</span><span class="p">{{l.place}}</span></button>
+</sc-for>
+<sc-if value="{{d.none}}" hint-placeholder-val="{{false}}"><p class="none">Bu gün için ders yok</p></sc-if>
+</div>
+</sc-for>
+</div>
+<div class="lgnd"><span class="ty ty-umumi">Umumi ders</span><span class="ty ty-mahalle">Mahalle / cemaat</span><span class="ty ty-genclik">Gençlik / öğrenci</span><span class="ty ty-kuran">Kur'an-ı Kerim</span></div>
+<div class="agenda">
+<div class="kd" role="group" aria-label="Gün seçin">
+<sc-for list="{{kdays}}" as="k" hint-placeholder-count="8">
+<button type="button" class="{{k.cls}}" aria-pressed="{{k.pressed}}" onClick="{{k.pick}}">{{k.label}}</button>
+</sc-for>
+</div>
+<sc-for list="{{agendaDays}}" as="d" hint-placeholder-count="4">
+<div class="aday">
+<h3>{{d.long}}<span>{{d.date}}</span></h3>
+<sc-if value="{{d.holiday}}" hint-placeholder-val="{{false}}"><span class="hol" style="margin-bottom:10px"><b>CUMHURİYET BAYRAMI</b>Mahalle dersleri cuma gününe alındı</span></sc-if>
+<sc-for list="{{d.items}}" as="l" hint-placeholder-count="1">
+<button type="button" class="lb" onClick="{{l.open}}"><span class="t">{{l.time}}</span><span class="tx"><span class="{{l.tcls}}">{{l.tag}}</span><span class="n">{{l.title}}</span><span class="p">{{l.place}}</span></span></button>
+</sc-for>
+</div>
+</sc-for>
+<sc-if value="{{noAgenda}}" hint-placeholder-val="{{false}}"><p class="empty">Seçtiğiniz gün için ders bulunmuyor.</p></sc-if>
+</div>
+</sc-if>
+<sc-if value="{{showList}}" hint-placeholder-val="{{false}}">
+<div class="plist">
+<sc-for list="{{listAll}}" as="l" hint-placeholder-count="4">
+<article class="prow">
+<div class="dt"><b>{{l.d}}</b><span>{{l.m}}</span></div>
+<div class="ph {{l.ph}}"></div>
+<div><span class="{{l.tcls}}">{{l.tag}}</span><h3>{{l.title}}</h3><p class="meta"><svg class="ico"><use href="#i-pin"></use></svg>{{l.place}} · {{l.when}}</p></div>
+<div class="ra"><button type="button" class="pri" onClick="{{l.open}}">Ayrıntılar</button><button type="button" aria-label="{{l.addLabel}}"><svg class="ico"><use href="#i-calplus"></use></svg>Takvime ekle</button></div>
+</article>
+</sc-for>
+<sc-if value="{{noList}}" hint-placeholder-val="{{false}}"><p class="empty">Bu seçimde program bulunmuyor. Başka bir dönem veya ders türü seçebilirsiniz.</p></sc-if>
+</div>
+</sc-if>
+<div class="band">
+<div class="band-in">
+<span class="bi"><svg class="ico"><use href="#i-calplus"></use></svg></span>
+<div>
+<h3>Programı takviminize ekleyin</h3>
+<p>Takvime abone olun; ders değişiklikleri telefonunuzun takvimine kendiliğinden yansısın.</p>
+</div>
+<div class="acts">
+<a class="btn btn-gold" href="#">Takvime Abone Ol <svg class="ico"><use href="#i-arrow"></use></svg></a>
+<a class="btn btn-ghost" href="@@L_KAYIT@@">Programlara Başvur</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<sc-if value="{{lessonOpen}}" hint-placeholder-val="{{false}}">
+<button class="dscrim" type="button" aria-label="Ayrıntıları kapat" onClick="{{closeLesson}}"></button>
+<aside class="drawer" role="dialog" aria-modal="true" aria-label="Ders ayrıntıları">
+<div class="dr-ph {{lesson.ph}}"><span class="grab2" aria-hidden="true"></span><button class="icon-btn" type="button" aria-label="Kapat" onClick="{{closeLesson}}"><svg class="ico"><use href="#i-close"></use></svg></button></div>
+<div class="dr-bd">
+<span class="{{lesson.tcls}}">{{lesson.tag}}</span>
+<h2>{{lesson.title}}</h2>
+<ul class="dr-rows">
+<li><svg class="ico"><use href="#i-cal"></use></svg><span>Tarih</span><b>{{lesson.d}} {{lesson.m}} · {{lesson.when}}</b></li>
+<li><svg class="ico"><use href="#i-pin"></use></svg><span>Yer</span><b>{{lesson.place}}</b></li>
+<li><svg class="ico"><use href="#i-book"></use></svg><span>Okunan eser</span><b>{{lesson.book}}</b></li>
+<li><svg class="ico"><use href="#i-user"></use></svg><span>Dersi veren</span><b>[İsim]</b></li>
+</ul>
+<p class="dr-note">Ders hakkında bilgi almak için WhatsApp hattımızdan yazabilirsiniz.</p>
+<div class="dr-acts">
+<button type="button" class="pri"><svg class="ico"><use href="#i-calplus"></use></svg>Takvime ekle</button>
+<a href="#"><svg class="ico"><use href="#i-map"></use></svg>Haritada aç</a>
+<a href="#"><svg class="ico"><use href="#i-wa"></use></svg>WhatsApp'tan sor</a>
+<button type="button"><svg class="ico"><use href="#i-share"></use></svg>Paylaş</button>
+</div>
+</div>
+</aside>
+</sc-if>

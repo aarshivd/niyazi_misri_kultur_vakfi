@@ -1,0 +1,158 @@
+<section class="phero">
+<div class="phero-bg bg-ilet" role="img" aria-label="Gün batımında Malatya şehri ve dağlar"></div>
+<div class="wrap">
+<nav class="crumb" aria-label="Sayfa yolu"><a href="@@L_HOME@@">Ana Sayfa</a><svg class="ico"><use href="#i-right"></use></svg><span aria-current="page">Kayıt ve İletişim</span></nav>
+<p class="eyebrow">KAYIT VE İLETİŞİM</p>
+<h1>Kayıt ve İletişim</h1>
+<p class="lead">Kayıtlar WhatsApp veya telefon görüşmesiyle yapılır. Programınızı ve bölgenizi seçin; size en yakın sorumluya doğrudan ulaşın.</p>
+<div class="acts">
+<a class="btn btn-gold" href="#kayit">Kayıt Ol <svg class="ico"><use href="#i-arrow"></use></svg></a>
+<a class="btn btn-ghost" href="#iletisim">Genel İletişim</a>
+</div>
+</div>
+</section>
+
+<nav class="subnav" aria-label="Sayfa bölümleri">
+<div class="wrap">
+<a class="on" href="#kayit">Kayıt</a>
+<a href="#iletisim">Genel iletişim</a>
+<a href="#sss">Sık sorulanlar</a>
+<span class="grow1"></span>
+<a class="btn btn-gold" href="#"><svg class="ico"><use href="#i-wa"></use></svg>WhatsApp Hattı</a>
+</div>
+</nav>
+
+<section class="sec light" id="kayit">
+<div class="mist-bg" aria-hidden="true"></div>
+<div class="wrap">
+<div class="sec-hd">
+<div>
+<p class="eyebrow">KAYIT</p>
+<h2>Üç adımda kayıt</h2>
+<p>Çevrim içi form yok: kaydınızı, programınızın ve bölgenizin sorumlusuyla konuşarak yaparsınız.</p>
+</div>
+</div>
+<ol class="ksteps">
+<li><b>1</b><div><strong>Program ve bölgenizi seçin</strong><span>Aşağıdan programı ve oturduğunuz bölgeyi işaretleyin.</span></div></li>
+<li><b>2</b><div><strong>WhatsApp'tan yazın ya da arayın</strong><span>Hazır mesajla sorumluya yazın veya doğrudan arayın.</span></div></li>
+<li><b>3</b><div><strong>Tanışma görüşmesi, kesin kayıt</strong><span>Uygun gün ve saat birlikte belirlenir, kaydınız tamamlanır.</span></div></li>
+</ol>
+<div class="kpick">
+<p class="klbl2">Program</p>
+<div class="kopts" role="radiogroup" aria-label="Program seçin">
+<sc-for list="{{kprogs}}" as="g" hint-placeholder-count="3">
+<button type="button" role="radio" class="{{g.cls}}" aria-checked="{{g.sel}}" onClick="{{g.pick}}">
+<span class="rd"><span class="{{g.statusCls}}">{{g.status}}</span><i></i></span>
+<b>{{g.title}}</b>
+<span class="d">Son başvuru: {{g.date}}</span>
+</button>
+</sc-for>
+</div>
+<p class="klbl2">Bölge</p>
+<div class="dchips kregs" role="group" aria-label="Bölge seçin">
+<sc-for list="{{regs}}" as="r" hint-placeholder-count="6">
+<button type="button" class="{{r.cls}}" aria-pressed="{{r.pressed}}" onClick="{{r.pick}}">{{r.label}}</button>
+</sc-for>
+</div>
+</div>
+<div class="kres">
+<div class="kres-main">
+<p class="klbl2">Size en yakın sorumlu</p>
+<sc-for list="{{kcontacts}}" as="c" hint-placeholder-count="1">
+<article class="gl ccard">
+<div class="cc-hd">
+<span class="avatar sm"><svg class="ico"><use href="#i-user"></use></svg></span>
+<div><b>[Ad Soyad]</b><span>{{c.role}}</span></div>
+<span class="cc-prog">{{c.title}}</span>
+</div>
+<ul class="cc-meta">
+<li><svg class="ico"><use href="#i-pin"></use></svg><span>{{c.area}}</span></li>
+<li><svg class="ico"><use href="#i-clock"></use></svg><span>[Görüşme saatleri]</span></li>
+<li><svg class="ico"><use href="#i-phone"></use></svg><span>[Telefon]</span></li>
+</ul>
+<div class="wab"><span class="wab-l"><svg class="ico"><use href="#i-wa"></use></svg>Hazır mesaj</span><p>{{kmsg}}</p></div>
+<div class="cc-acts">
+<a class="btn btn-ink" href="#"><svg class="ico"><use href="#i-wa"></use></svg>WhatsApp'tan Yaz</a>
+<a class="btn btn-line" href="#"><svg class="ico"><use href="#i-phone"></use></svg>Ara</a>
+</div>
+</article>
+</sc-for>
+<p class="kfall"><svg class="ico"><use href="#i-info"></use></svg>Bölgenizde sorumlu bulamazsanız genel WhatsApp hattımıza yazın; sizi en yakın medreseye yönlendiririz.</p>
+</div>
+<aside class="kside">
+<div class="gl after">
+<h3>Görüşmede neler konuşulur?</h3>
+<ul class="kchk">
+<li><svg class="ico"><use href="#i-check"></use></svg><span>Adınız, yaşınız ve okulunuz</span></li>
+<li><svg class="ico"><use href="#i-check"></use></svg><span>Oturduğunuz ilçe ve mahalle</span></li>
+<li><svg class="ico"><use href="#i-check"></use></svg><span>Size uygun gün ve saatler</span></li>
+<sc-if value="{{kNoteUni}}" hint-placeholder-val="{{false}}"><li><svg class="ico"><use href="#i-check"></use></svg><span>Varsa barınma ihtiyacınız</span></li></sc-if>
+<sc-if value="{{kNoteLise}}" hint-placeholder-val="{{false}}"><li><svg class="ico"><use href="#i-check"></use></svg><span>Veli bilgisi: lise programında görüşmeyi veli yapar</span></li></sc-if>
+</ul>
+</div>
+<div class="gl kinfo"><svg class="ico"><use href="#i-info"></use></svg><p>{{kprog.note}}</p></div>
+</aside>
+</div>
+</div>
+</section>
+
+<section class="sec dark" id="iletisim">
+<div class="wrap">
+<div class="sec-hd">
+<div>
+<p class="eyebrow">GENEL İLETİŞİM</p>
+<h2>Vakıf Merkezi</h2>
+<p>Programlar dışındaki her soru için vakıf merkezimize ulaşabilirsiniz.</p>
+</div>
+</div>
+<div class="cways dk">
+<a class="gd cway" href="#"><span class="ic"><svg class="ico"><use href="#i-phone"></use></svg></span><b>Telefon</b><span>[Telefon]</span><span class="go">Ara <svg class="ico"><use href="#i-arrow"></use></svg></span></a>
+<a class="gd cway" href="#"><span class="ic"><svg class="ico"><use href="#i-wa"></use></svg></span><b>WhatsApp hattı</b><span>[WhatsApp hattı]</span><span class="go">Yazın <svg class="ico"><use href="#i-arrow"></use></svg></span></a>
+<a class="gd cway" href="#"><span class="ic"><svg class="ico"><use href="#i-mail"></use></svg></span><b>E-posta</b><span>[E-posta]</span><span class="go">E-posta gönder <svg class="ico"><use href="#i-arrow"></use></svg></span></a>
+<a class="gd cway" href="#"><span class="ic"><svg class="ico"><use href="#i-map"></use></svg></span><b>Konum</b><span>Battalgazi · [Mahalle] Mah.</span><span class="go">Haritada aç <svg class="ico"><use href="#i-arrow"></use></svg></span></a>
+</div>
+<div class="cgrid dk">
+<div class="gd mapmini">
+<div class="mm">@@MAPMINI@@</div>
+<div class="mmft"><div><b>Vakıf Merkezi</b><span>Battalgazi · [Mahalle] Mah. · Tam konum haritalar uygulamasında</span></div><a class="btn btn-gold btn-sm" href="#"><svg class="ico"><use href="#i-map"></use></svg>Haritada Aç</a></div>
+</div>
+<div class="gd hours">
+<h3>Ziyaret saatleri</h3>
+<ul>
+<li>Hafta içi<b>[Saatler]</b></li>
+<li>Cumartesi<b>[Saatler]</b></li>
+<li>Pazar<b>[Saatler]</b></li>
+</ul>
+<a class="btn btn-gold wch" href="#"><svg class="ico"><use href="#i-wa"></use></svg>WhatsApp Kanalına Katıl</a>
+<div class="soc2">
+<a href="#" aria-label="YouTube"><svg class="ico"><use href="#i-yt"></use></svg></a>
+<a href="#" aria-label="Instagram"><svg class="ico"><use href="#i-ig"></use></svg></a>
+<a href="#" aria-label="X"><svg class="ico"><use href="#i-x"></use></svg></a>
+<a href="#" aria-label="Facebook"><svg class="ico"><use href="#i-fb"></use></svg></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec light" id="sss">
+<div class="mist-bg" aria-hidden="true"></div>
+<div class="wrap two-s">
+<div class="gl faq">
+<h3>Sık sorulanlar</h3>
+<details open><summary>Kayıt için form doldurmam gerekir mi?<svg class="ico"><use href="#i-down"></use></svg></summary><p>Hayır. Kayıtlar yalnızca WhatsApp veya telefon görüşmesiyle yapılır; sitede form yoktur.</p></details>
+<details><summary>Eğitimler ücretli mi?<svg class="ico"><use href="#i-down"></use></svg></summary><p>[Ücret bilgisi buraya yazılacak.]</p></details>
+<details><summary>Görüşmede hangi bilgiler istenir?<svg class="ico"><use href="#i-down"></use></svg></summary><p>Adınız, okulunuz, bölgeniz ve size uygun gün-saatler sorulur. [Gerekli belgeler varsa buraya yazılacak.]</p></details>
+<details><summary>Barınma ihtiyacım var, ne yapmalıyım?<svg class="ico"><use href="#i-down"></use></svg></summary><p>Barınma talepleri yalnızca görüşmeyle alınır. Kayıt görüşmesinde belirtin ya da üniversite programı sorumlusunu arayın.</p></details>
+<details><summary>Lise öğrencisiyim, kaydı kim yapar?<svg class="ico"><use href="#i-down"></use></svg></summary><p>Lise programında kayıt görüşmesini öğrencinin velisi yapar.</p></details>
+</div>
+<div class="cta-x alt">
+<svg class="pat" aria-hidden="true"><defs><pattern id="pp7" width="96" height="96" patternUnits="userSpaceOnUse"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M48 10 59.3 21.3H75.3V37.3L86.6 48.6 75.3 59.9V75.9H59.3L48 87.2 36.7 75.9H20.7V59.9L9.4 48.6 20.7 37.3V21.3H36.7Z"></path><circle cx="48" cy="48.6" r="9"></circle></g></pattern></defs><rect width="100%" height="100%" fill="url(#pp7)"></rect></svg>
+<div class="in">
+<h3>Size en yakın medreseyi bulun</h3>
+<p>Malatya'nın merkez, ilçe ve köylerindeki ders mekânlarımız, hizmetleri ve programlarıyla.</p>
+<div class="acts"><a class="btn btn-gold" href="@@L_MED@@">Medreselerimiz <svg class="ico"><use href="#i-arrow"></use></svg></a></div>
+</div>
+</div>
+</div>
+</section>

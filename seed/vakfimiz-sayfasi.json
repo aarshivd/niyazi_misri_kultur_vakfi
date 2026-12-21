@@ -1,0 +1,218 @@
+{
+  "_not": "`href` dil öneki olmadan yazılır; sitede `/[dil]` öneki eklenir. `showOnHome` işaretli ilk 5 hizmet ana sayfadaki \"Faaliyet Alanlarımız\" kartlarını besler (kısa başlık ve kısa açıklamayla).",
+  "veri": {
+    "historyMarkdown": {
+      "tr": "Niyazi Mısri Kültür Vakfı, [kuruluş yılı] yılında Malatya'da, Risale-i Nur'un iman ve ahlak hizmetini kurumsal bir çatı altında sürdürmek amacıyla kuruldu.\n\nVakfımız adını, 1618'de Malatya'da doğan mutasavvıf şair Niyâzî-i Mısrî'den alır. Derdin içinde dermanı arayan tefekkür geleneği, hizmet anlayışımıza ilham verir.\n\nBugün merkez, ilçe ve köylerdeki medreselerimizde haftalık dersler, Kur'an-ı Kerim eğitimi ve gençlik programlarıyla Malatya'nın dört bir yanına ulaşmaya çalışıyoruz."
+    },
+    "milestones": [
+      {
+        "yearLabel": {
+          "tr": "[YIL]"
+        },
+        "text": {
+          "tr": "Vakfın kuruluşu ve ilk haftalık umumi ders"
+        }
+      },
+      {
+        "yearLabel": {
+          "tr": "[YIL]"
+        },
+        "text": {
+          "tr": "İlk medresenin açılışı"
+        }
+      },
+      {
+        "yearLabel": {
+          "tr": "[YIL]"
+        },
+        "text": {
+          "tr": "İlçe ve köy derslerinin başlaması"
+        }
+      },
+      {
+        "yearLabel": {
+          "tr": "[YIL]"
+        },
+        "text": {
+          "tr": "Lise ve üniversite gençlik programları"
+        }
+      },
+      {
+        "yearLabel": {
+          "tr": "BUGÜN"
+        },
+        "text": {
+          "tr": "Malatya'nın merkez, ilçe ve köylerinde ders halkaları"
+        }
+      }
+    ],
+    "principles": [
+      {
+        "icon": "book",
+        "title": {
+          "tr": "İman ve ilim"
+        },
+        "text": {
+          "tr": "İman hakikatlerini Risale-i Nur'un tahkiki metoduyla okumak, anlamak ve anlatmak."
+        }
+      },
+      {
+        "icon": "lamp",
+        "title": {
+          "tr": "Güzel ahlak"
+        },
+        "text": {
+          "tr": "Kur'an ve Sünnet'in ahlakını gündelik hayatta yaşamak ve gençlere örnek olmak."
+        }
+      },
+      {
+        "icon": "mosque",
+        "title": {
+          "tr": "Hizmet"
+        },
+        "text": {
+          "tr": "Şehrin her köşesine, her yaştan insana ulaşan ders ve programlar düzenlemek."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "tr": "Kardeşlik"
+        },
+        "text": {
+          "tr": "Birlik ve ittifakı esas alan, yardımlaşan bir topluluk olmak."
+        }
+      }
+    ],
+    "services": [
+      {
+        "title": {
+          "tr": "Risale-i Nur Dersleri"
+        },
+        "shortTitle": {
+          "tr": "Risale-i Nur Dersleri"
+        },
+        "description": {
+          "tr": "Haftalık umumi dersler, mahalle ve cemaat dersleriyle Risale-i Nur'u birlikte okuyup müzakere ediyoruz."
+        },
+        "shortDescription": {
+          "tr": "İman hakikatlerini birlikte okuyup müzakere ediyoruz."
+        },
+        "image": "hizmet-1.webp",
+        "linkLabel": {
+          "tr": "Ders programı"
+        },
+        "href": "/programlar",
+        "showOnHome": true
+      },
+      {
+        "title": {
+          "tr": "Kur'an-ı Kerim Eğitimi"
+        },
+        "shortTitle": {
+          "tr": "Kur'an-ı Kerim"
+        },
+        "description": {
+          "tr": "Yüzüne okuma ve tecvid eğitimini müftülük iş birliğiyle, dönemlik gruplar hâlinde sürdürüyoruz."
+        },
+        "shortDescription": {
+          "tr": "Yüzüne okuma ve tecvid; müftülük iş birliğiyle."
+        },
+        "image": "minare.webp",
+        "linkLabel": {
+          "tr": "Kayıt ve iletişim"
+        },
+        "href": "/kayit-ve-iletisim?program=kuran#kayit",
+        "showOnHome": true
+      },
+      {
+        "title": {
+          "tr": "Medreseler"
+        },
+        "shortTitle": {
+          "tr": "Medreseler"
+        },
+        "description": {
+          "tr": "Merkezden köylere uzanan ders ve sohbet mekânlarımız; hizmetleri, haftalık programları ve Haritada aç düğmesiyle."
+        },
+        "shortDescription": {
+          "tr": "Merkezden köylere ders ve sohbet mekânları."
+        },
+        "image": "hizmet-3.webp",
+        "linkLabel": {
+          "tr": "Medreselerimiz"
+        },
+        "href": "/medreseler",
+        "showOnHome": true
+      },
+      {
+        "title": {
+          "tr": "Gençlik ve Öğrenci"
+        },
+        "shortTitle": {
+          "tr": "Gençlik ve Öğrenci"
+        },
+        "description": {
+          "tr": "Lise ve üniversite öğrencilerine ders, program ve etkinlikler; barınma ihtiyacı için iletişim desteği."
+        },
+        "shortDescription": {
+          "tr": "Lise ve üniversite öğrencilerine özel halkalar."
+        },
+        "image": "kitaplar.webp",
+        "linkLabel": {
+          "tr": "Programlara başvur"
+        },
+        "href": "/kayit-ve-iletisim?program=universite#kayit",
+        "showOnHome": true
+      },
+      {
+        "title": {
+          "tr": "Kültür ve Sohbet"
+        },
+        "shortTitle": {
+          "tr": "Kültür ve Sohbet"
+        },
+        "description": {
+          "tr": "Kitap okuma halkaları, sohbetler ve kültür buluşmalarıyla manevi değerlerimizi yaşatıyoruz."
+        },
+        "shortDescription": {
+          "tr": "Vecize, kitap okuma ve kültür buluşmaları."
+        },
+        "image": "hizmet-5.webp",
+        "linkLabel": {
+          "tr": "Etkinlikler"
+        },
+        "href": "/duyurular?kategori=etkinlik",
+        "showOnHome": true
+      },
+      {
+        "title": {
+          "tr": "Yaz ve Yarıyıl Programları"
+        },
+        "shortTitle": {
+          "tr": "Yaz ve Yarıyıl Programları"
+        },
+        "description": {
+          "tr": "Okul tatillerinde gençlere yönelik okuma ve sohbet programları düzenliyoruz."
+        },
+        "shortDescription": {
+          "tr": "Okul tatillerinde okuma ve sohbet programları."
+        },
+        "image": "gunes.webp",
+        "linkLabel": {
+          "tr": "Dönemlik programlar"
+        },
+        "href": "/programlar?donem=donemlik",
+        "showOnHome": false
+      }
+    ],
+    "meta": {
+      "description": {
+        "tr": "Malatya'da Risale-i Nur hizmetini; dersler, Kur'an-ı Kerim eğitimi, medreseler ve gençlik programlarıyla yürüten bir vakıfız."
+      }
+    },
+    "translationStatus": {
+      "tr": "tamam"
+    }
+  }
+}

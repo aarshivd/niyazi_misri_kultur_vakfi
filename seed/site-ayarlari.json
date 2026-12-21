@@ -1,0 +1,104 @@
+{
+  "_not": "`headquarters` medrese slug'ıdır (vakıf merkezi). Boş sosyal medya ve kanal bağlantılarının düğmeleri sitede gizlenir. Diller ve yasal metinler ayrı tekil kayıttadır: `diller-ve-yasal.json` (`admin-settings`, yalnızca yönetici).",
+  "veri": {
+    "contact": {
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp hattı]",
+      "email": "[E-posta]"
+    },
+    "headquarters": "merkez",
+    "visitingHours": [
+      {
+        "label": {
+          "tr": "Hafta içi"
+        },
+        "hours": {
+          "tr": "[Saatler]"
+        }
+      },
+      {
+        "label": {
+          "tr": "Cumartesi"
+        },
+        "hours": {
+          "tr": "[Saatler]"
+        }
+      },
+      {
+        "label": {
+          "tr": "Pazar"
+        },
+        "hours": {
+          "tr": "[Saatler]"
+        }
+      }
+    ],
+    "social": {
+      "youtube": "",
+      "instagram": "",
+      "x": "",
+      "facebook": ""
+    },
+    "whatsappChannel": "",
+    "topStrip": {
+      "active": true,
+      "text": {
+        "tr": "Kur'an-ı Kerim kış dönemi kayıtları açık."
+      },
+      "linkText": {
+        "tr": "Son başvuru 15 Kasım"
+      },
+      "link": "/kayit-ve-iletisim?program=kuran#kayit",
+      "endDate": "2026-11-15"
+    },
+    "promoVideo": "",
+    "educationTerm": "2026–2027",
+    "faq": [
+      {
+        "question": {
+          "tr": "Kayıt için form doldurmam gerekir mi?"
+        },
+        "answer": {
+          "tr": "Hayır. Kayıtlar yalnızca WhatsApp veya telefon görüşmesiyle yapılır; sitede form yoktur."
+        }
+      },
+      {
+        "question": {
+          "tr": "Eğitimler ücretli mi?"
+        },
+        "answer": {
+          "tr": "[Ücret bilgisi buraya yazılacak.]"
+        }
+      },
+      {
+        "question": {
+          "tr": "Görüşmede hangi bilgiler istenir?"
+        },
+        "answer": {
+          "tr": "Adınız, okulunuz, bölgeniz ve size uygun gün-saatler sorulur. [Gerekli belgeler varsa buraya yazılacak.]"
+        }
+      },
+      {
+        "question": {
+          "tr": "Barınma ihtiyacım var, ne yapmalıyım?"
+        },
+        "answer": {
+          "tr": "Barınma talepleri yalnızca görüşmeyle alınır. Kayıt görüşmesinde belirtin ya da üniversite programı sorumlusunu arayın."
+        }
+      },
+      {
+        "question": {
+          "tr": "Lise öğrencisiyim, kaydı kim yapar?"
+        },
+        "answer": {
+          "tr": "Lise programında kayıt görüşmesini öğrencinin velisi yapar."
+        }
+      }
+    ],
+    "meta": {
+      "description": {
+        "tr": "Malatya'da Risale-i Nur dersleri, Kur'an-ı Kerim eğitimi, medreseler ve gençlik programları."
+      }
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "_not": "`contentMarkdown` seed betiğinde Payload Lexical biçimine çevrilir (`convertMarkdownToLexical`). Tarihler tasarımdaki Duyurular sayfasının sırasını korur; son iki \"faaliyet\" kaydı ana sayfadaki Faaliyet akışı için eklenmiştir. `program` kayıt programı anahtarı, `madrasa` medrese slug'ıdır. Kapak görseli olmayan duyuru metin kartı olarak görünür.",
+  "kayitlar": [
+    {
+      "slug": "29-ekim-haftasinda-ders-degisikligi",
+      "title": {
+        "tr": "29 Ekim haftasında ders değişikliği"
+      },
+      "category": "duyuru",
+      "publishedAt": "2026-10-26",
+      "coverImage": null,
+      "excerpt": {
+        "tr": "Cumhuriyet Bayramı nedeniyle perşembe günkü mahalle dersleri cuma gününe alındı."
+      },
+      "contentMarkdown": {
+        "tr": "Cumhuriyet Bayramı nedeniyle perşembe günkü mahalle dersleri cuma gününe alındı."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "kuran-i-kerim-kis-donemi-kayitlari-basladi",
+      "title": {
+        "tr": "Kur'an-ı Kerim kış dönemi kayıtları başladı"
+      },
+      "category": "kayit",
+      "publishedAt": "2026-10-24",
+      "coverImage": "cami-mavi.webp",
+      "excerpt": {
+        "tr": "Hafta sonu gruplarına kayıtlar 15 Kasım 2026 Pazar gününe kadar WhatsApp ve telefonla alınıyor."
+      },
+      "contentMarkdown": {
+        "tr": "Vakfımızın müftülük iş birliğiyle yürüttüğü Kur'an-ı Kerim eğitiminin kış dönemi için kayıtlar başladı. Yüzüne okuma ve tecvid gruplarına katılmak isteyenler **15 Kasım 2026 Pazar** gününe kadar kayıt olabilir.\n\n## Kimler katılabilir?\n\n[Yaş aralığı ve seviye bilgisi]. Okumaya yeni başlayanlar için elifba grubu, okumayı bilenler için tecvid grubu açılacaktır.\n\n## Eğitim nerede ve ne zaman?\n\n- Dönem: 22 Kasım 2026'dan itibaren 12 hafta\n- Gün ve saat: Hafta sonları 10.00–12.00\n- Yer: Vakıf Merkezi ve ilçe medreseleri\n\n## Nasıl kayıt olunur?\n\nBölgenizdeki Kur'an-ı Kerim sorumlusuna WhatsApp'tan yazmanız ya da onu aramanız yeterlidir. Görüşmede size uygun grup ve gün birlikte belirlenir. 18 yaşından küçükler için görüşmeyi veli yapar."
+      },
+      "pinned": true,
+      "summary": {
+        "deadline": "2026-11-15T23:59:00+03:00",
+        "term": {
+          "tr": "22 Kasım 2026'dan itibaren 12 hafta"
+        },
+        "place": {
+          "tr": "Vakıf Merkezi ve ilçe medreseleri"
+        },
+        "phone": "[Telefon]"
+      },
+      "program": "kuran",
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "2026-2027-ders-programi-yayinda",
+      "title": {
+        "tr": "2026–2027 ders programı yayında"
+      },
+      "category": "duyuru",
+      "publishedAt": "2026-10-20",
+      "coverImage": "medrese.webp",
+      "excerpt": {
+        "tr": "Haftalık, aylık ve dönemlik derslerin tamamı ilçe ilçe programda."
+      },
+      "contentMarkdown": {
+        "tr": "Haftalık, aylık ve dönemlik derslerin tamamı ilçe ilçe programda."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "lise-genclik-programi-basvurulari-acildi",
+      "title": {
+        "tr": "Lise gençlik programı başvuruları açıldı"
+      },
+      "category": "kayit",
+      "publishedAt": "2026-10-18",
+      "coverImage": "minare.webp",
+      "excerpt": {
+        "tr": "Hafta sonu ders, kitap okuma, etüt ve etkinlik programı için başvuruları veliler yapabilir."
+      },
+      "contentMarkdown": {
+        "tr": "Hafta sonu ders, kitap okuma, etüt ve etkinlik programı için başvuruları veliler yapabilir."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": "lise",
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "darendede-yeni-bir-ders-halkasi-acildi",
+      "title": {
+        "tr": "Darende'de yeni bir ders halkası açıldı"
+      },
+      "category": "haber",
+      "publishedAt": "2026-10-16",
+      "coverImage": "hizmet-3.webp",
+      "excerpt": {
+        "tr": "Darende Medresesi'nde pazar günleri umumi ders yapılacak."
+      },
+      "contentMarkdown": {
+        "tr": "Darende Medresesi'nde pazar günleri umumi ders yapılacak."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": "darende",
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "universitelilerle-tanisma-bulusmasi-yapildi",
+      "title": {
+        "tr": "Üniversitelilerle tanışma buluşması yapıldı"
+      },
+      "category": "faaliyet",
+      "publishedAt": "2026-10-09",
+      "coverImage": "kitaplar.webp",
+      "excerpt": {
+        "tr": "Şehre yeni gelen öğrencilerle çay ve sohbet buluşmasında bir araya geldik."
+      },
+      "contentMarkdown": {
+        "tr": "Şehre yeni gelen öğrencilerle çay ve sohbet buluşmasında bir araya geldik."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "yaz-okuma-programi-tamamlandi",
+      "title": {
+        "tr": "Yaz okuma programı tamamlandı"
+      },
+      "category": "faaliyet",
+      "publishedAt": "2026-09-28",
+      "coverImage": "gunes.webp",
+      "excerpt": {
+        "tr": "Yaz boyunca gençlerle okunan eserler kapanış buluşmasında değerlendirildi."
+      },
+      "contentMarkdown": {
+        "tr": "Yaz boyunca gençlerle okunan eserler kapanış buluşmasında değerlendirildi."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "universiteliler-kahvaltisi",
+      "title": {
+        "tr": "Üniversiteliler kahvaltısı"
+      },
+      "category": "etkinlik",
+      "publishedAt": "2026-09-20",
+      "coverImage": "kitaplar.webp",
+      "excerpt": {
+        "tr": "Kasım ayı buluşmamız Gençlik Medresesi'nde sabah 10.00'da."
+      },
+      "contentMarkdown": {
+        "tr": "Kasım ayı buluşmamız Gençlik Medresesi'nde sabah 10.00'da."
+      },
+      "pinned": false,
+      "summary": {
+        "term": {
+          "tr": "15 Kasım 2026, 10.00"
+        },
+        "place": {
+          "tr": "Gençlik Medresesi"
+        }
+      },
+      "program": null,
+      "madrasa": "genclik",
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "yeni-donem-ders-halkalari-basladi",
+      "title": {
+        "tr": "Yeni dönem ders halkaları başladı"
+      },
+      "category": "faaliyet",
+      "publishedAt": "2026-08-31",
+      "coverImage": "kutuphane.webp",
+      "excerpt": {
+        "tr": "Battalgazi ve Yeşilyurt'ta haftalık dersler yeniden açıldı."
+      },
+      "contentMarkdown": {
+        "tr": "Battalgazi ve Yeşilyurt'ta haftalık dersler yeniden açıldı."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "koy-dersleri-akcadag-ve-darende",
+      "title": {
+        "tr": "Köy dersleri: Akçadağ ve Darende"
+      },
+      "category": "faaliyet",
+      "publishedAt": "2026-07-20",
+      "coverImage": "minare.webp",
+      "excerpt": {
+        "tr": "İlçe programımıza yeni köyler eklendi."
+      },
+      "contentMarkdown": {
+        "tr": "İlçe programımıza yeni köyler eklendi."
+      },
+      "pinned": false,
+      "summary": {},
+      "program": null,
+      "madrasa": null,
+      "sendNotification": false,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# bağımlılıklar
+node_modules/
+.pnpm-store/
+
+# Next.js / derleme
+.next/
+.next-panel-test/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Serwist (servis çalışanı çıktıları)
+public/sw.js
+public/sw.js.map
+public/swe-worker-*.js
+
+# ortam
+.env
+.env.local
+.env.production
+.env.staging
+.env.*.local
+
+# yerel medya (R2 yokken)
+public/media/
+media/
+
+# testler
+test-results/
+tests/.yonetici.json
+playwright-report/
+blob-report/
+coverage/
+
+# sistem
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+pnpm-debug.log*

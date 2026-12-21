@@ -1,0 +1,26 @@
+/* reference.css .ncard.tx: metin kartı (kapak görseli olmayan duyuru). Zemin gradyanı ve köşedeki soluk desen Tailwind ile yazılamaz. */
+.glass.duyuru-metin-karti {
+  position: relative;
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.8), rgba(244, 235, 218, 0.86));
+}
+.duyuru-metin-karti::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: -34px;
+  bottom: -34px;
+  width: 190px;
+  height: 190px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23A07A3C' stroke-width='1.1'%3E%3Cpath d='M48 10 59.3 21.3H75.3V37.3L86.6 48.6 75.3 59.9V75.9H59.3L48 87.2 36.7 75.9H20.7V59.9L9.4 48.6 20.7 37.3V21.3H36.7Z'/%3E%3Cpath d='M48 24 55.6 31.4H66.4V42.2L74 49.8 66.4 57.4V68.2H55.6L48 75.6 40.4 68.2H29.6V57.4L22 49.8 29.6 42.2V31.4H40.4Z'/%3E%3Ccircle cx='48' cy='48.6' r='9'/%3E%3C/g%3E%3C/svg%3E")
+    center / contain no-repeat;
+  opacity: 0.35;
+  pointer-events: none;
+}
+/* reference.css telefon: desen küçülür */
+@media (max-width: 700px) {
+  .duyuru-metin-karti::after {
+    width: 130px;
+    height: 130px;
+    inset-inline-end: -26px;
+    bottom: -26px;
+  }
+}

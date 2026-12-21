@@ -1,0 +1,285 @@
+@import 'tailwindcss';
+@import './theme.css';
+@import './temalar.css';
+
+/* Inter: kırpılmış yerel değişken yazı tipi (scripts/yazi/yazi-kirp.py; kaynak @fontsource-variable/inter, OFL). Önceki next/font çıktısıyla aynı iki parça ve aynı unicode-range:
+   latin (38 KB) + yalnızca Latin Extended-A (11 KB; Türkçe, Kürtçe, Zazaca harfleri). Google'ın latin-ext dosyası 85 KB'tı. CSS içindeki url() Next tarafından hash'li ve
+   değişmez önbellekli bir dosyaya çevrilir. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./yazi/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./yazi/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017F;
+}
+/* Noto Sans Arabic: kırpılmış yerel değişken yazı tipi (scripts/yazi/yazi-kirp.py; kaynak @fontsource-variable/noto-sans-arabic, OFL). Arapça glifler olduğu gibi (harekeler, ayet işaretleri)
+   ağırlık ekseni 400–700'e daraltılmış (90 KB; Google'ın dosyası 166 KB; eksen 700'de sabitlenir); Latin yardımcısı Basic Latin + Latin-1 (22 KB; `font-black` rakamlar için 900'e kadar): Arapça sayfadaki boşluk, rakam, noktalama ve Latin harfler Inter'e düşmeden buradan gelir.
+   İki parçanın `font-weight` bildirimi AYNI olmalı (`400 900`): farklı bildirimli iki @font-face ayrı yüz sayılır, tarayıcı karakter aralığına bakmadan ağırlığa göre TEK yüz seçer ve Latin parçası hiç kullanılmaz (`tests/unit/yazi-kapsami.test.ts` bunu denetler).
+   Google'ın latin-ext parçası (17 KB) kalktı: Arapça sayfada Türkçeye düşen metnin ş ğ İ harfleri bir sonraki yazı tipi olan Inter'in Latin Ext-A dosyasından gelir. */
+@font-face {
+  font-family: 'Noto Sans Arabic';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./yazi/noto-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Noto Sans Arabic';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./yazi/noto-latin.woff2') format('woff2');
+  unicode-range: U+0020-007E, U+00A0-00FF, U+2012-2015, U+2018-201E, U+2022, U+2026;
+}
+/* Playfair Display: kırpılmış yerel değişken yazı tipi (normal ve italik; wght 400–700; latin + yalnızca Latin Extended-A). Kaynak @fontsource-variable/playfair-display (OFL). */
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./yazi/playfair-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./yazi/playfair-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./yazi/playfair-italic-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./yazi/playfair-italic-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-0130, U+0132-0151, U+0154-017F;
+}
+/* Yedek: Playfair yüklenene kadar metriği ona eşitlenmiş Times New Roman (önceki `Playfair Display Fallback` değerleri). */
+@font-face {
+  font-family: 'Playfair Display Fallback';
+  src: local('Times New Roman');
+  ascent-override: 97.25%;
+  descent-override: 22.56%;
+  line-gap-override: 0%;
+  size-adjust: 111.26%;
+}
+/* Amiri (ayet metni ve Arapça sayfa başlıkları): statik 400 ve 700; Arapça parça aynen, Latin parçası yalnızca boşluk, rakam ve noktalama (5 KB; Google'ın Latin parçası 20 KB'tı,
+   Latin harfler sıradaki yazı tipinden gelir). Kaynak @fontsource/amiri (OFL). Arapça olmayan sayfalarda yükleme sonrası devreye girer (theme.css → data-yazi-tam). */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./yazi/amiri-arabic-400.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./yazi/amiri-latin-400.woff2') format('woff2');
+  unicode-range: U+0020-0040, U+00A0, U+00B7, U+2012-2015, U+2018-201E, U+2022, U+2026;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./yazi/amiri-arabic-700.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./yazi/amiri-latin-700.woff2') format('woff2');
+  unicode-range: U+0020-0040, U+00A0, U+00B7, U+2012-2015, U+2018-201E, U+2022, U+2026;
+}
+/* Arapça yedekleri: Amiri ve Noto yüklenene kadar metriği onlara eşitlenmiş Times New Roman / Arial (önceki `Amiri Fallback` ve `Noto Sans Arabic Fallback` değerleri). Yazı tipi gelince yerleşim kaymaz.
+   Yedek yüzler yerel yazı tipidir ve her karakteri kapsar: zincirlerde web yazı tiplerinden SONRA yazılır (theme.css), yoksa web yazı tipinin kapsamadığı harfleri (ör. ş) Inter yerine yedek çizerdi. */
+@font-face {
+  font-family: 'Amiri Fallback';
+  src: local('Times New Roman');
+  ascent-override: 112.47%;
+  descent-override: 63.44%;
+  line-gap-override: 0%;
+  size-adjust: 99.94%;
+}
+@font-face {
+  font-family: 'Noto Sans Arabic Fallback';
+  src: local('Arial');
+  ascent-override: 113.22%;
+  descent-override: 60.81%;
+  line-gap-override: 0%;
+  size-adjust: 121.35%;
+}
+/* Yedek: Inter yüklenene kadar metriği Inter'e eşitlenmiş Arial (önceki `Inter Fallback` değerleri); yazı tipi gelince yerleşim kaymaz. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
+/* reference.css .ico — simgeler currentColor ile çizilir; ölçü bileşende ezilebilir (ör. düğmede 19px) */
+@layer components {
+  .ico {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+/* Arapça olmayan sayfadaki `lang="ar"` öğeler (dil adı çipleri, alt bilgi dil listesi) Arapça yazı tipiyle çizilir. */
+@layer base {
+  html:not(:lang(ar)) :lang(ar) {
+    font-family: var(--font-arabic);
+  }
+}
+
+/* Yerel <dialog>: tarayıcının modal kutu varsayılanları sıfırlanır; konum ve ölçü çağıranda (menü alttan, panel yandan). */
+@layer base {
+  dialog,
+  dialog:modal {
+    inset: auto;
+    width: auto;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    overflow: visible;
+  }
+}
+
+/* reference.css .dscrim (panel) ve .sheet-scrim (menü; data-scrim="menu") */
+dialog::backdrop {
+  background: rgb(3 6 5 / 0.55);
+  backdrop-filter: blur(2px);
+}
+dialog[data-scrim='menu']::backdrop {
+  background: rgb(3 6 5 / 0.58);
+}
+
+/* Açılış: 220 ms kayma + belirme; başlangıç konumu çağıranda (--dialog-baslangic), azaltılmış harekette yok. */
+@keyframes dialog-ac {
+  from {
+    opacity: 0;
+    transform: var(--dialog-baslangic, translateY(24px));
+  }
+}
+@keyframes dialog-belir {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.dialog-katman[open] {
+    animation: dialog-ac 220ms ease-out;
+  }
+  dialog.dialog-katman[open]::backdrop {
+    animation: dialog-belir 220ms ease-out;
+  }
+}
+
+/* reference.css .phero::before — sayfa başlığı örtüleri. Koyu tonlar tema belirteciyle (--overlay-rgb, --overlay-top-rgb); alttaki solma
+   --fade (altındaki bölümün zemini, PageHero ayarlar). Telefon öntanımlı; ≥701 px masaüstü; RTL'de yan örtü aynalanır. */
+.phero-ort {
+  background: linear-gradient(
+    180deg,
+    rgb(var(--overlay-top-rgb) / 0.6) 0%,
+    rgb(var(--overlay-top-rgb) / 0.45) 40%,
+    rgb(var(--overlay-top-rgb) / 0.7) 70%,
+    var(--fade, var(--color-night)) 100%
+  );
+}
+.phero-ort-duz {
+  background: linear-gradient(0deg, var(--fade, var(--color-night)) 0%, color-mix(in srgb, var(--fade, var(--color-night)) 0%, transparent) 24%);
+}
+@media (min-width: 701px) {
+  .phero-ort,
+  [dir='rtl'] .phero-ort {
+    background:
+      linear-gradient(
+        var(--phero-yon, 90deg),
+        rgb(var(--overlay-rgb) / 0.9) 0%,
+        rgb(var(--overlay-rgb) / 0.7) 34%,
+        rgb(var(--overlay-rgb) / 0.22) 64%,
+        rgb(var(--overlay-rgb) / 0.06) 100%
+      ),
+      linear-gradient(180deg, rgb(var(--overlay-top-rgb) / 0.55) 0%, rgb(var(--overlay-top-rgb) / 0) 30%),
+      linear-gradient(0deg, var(--fade, var(--color-night)) 0%, color-mix(in srgb, var(--fade, var(--color-night)) 0%, transparent) 44%);
+  }
+  [dir='rtl'] .phero-ort {
+    --phero-yon: 270deg;
+  }
+  .phero-ort-patx {
+    background: linear-gradient(0deg, var(--fade, var(--color-night)) 0%, color-mix(in srgb, var(--fade, var(--color-night)) 0%, transparent) 30%);
+  }
+  .phero-ort-split {
+    background: linear-gradient(0deg, var(--fade, var(--color-night)) 0%, color-mix(in srgb, var(--fade, var(--color-night)) 0%, transparent) 26%);
+  }
+}
+
+/* reference.css: `:where(.site) p { text-wrap: pretty }` ve `:where(h2, h3) { text-wrap: balance }` — başlıklar dengeli, paragraflar yetim satırsız kırılır. */
+@layer base {
+  p {
+    text-wrap: pretty;
+  }
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Ekran altı bölümler ve alt bilgi görünüme yaklaşana kadar yerleşim, boyama, yazı tipi ve (tembel) görsel işi yapmaz: ilk yerleşim görevi küçülür ve ilk boyamanın
+   yanında ~350 KB'lık ekran dışı istek başlamaz (Lighthouse telefon LCP). Yalnızca ilk bölüm (ana gösterim / sayfa başlığı) hariçtir.
+   `auto` anahtar sözcüğü: bölüm bir kez çizilince gerçek yüksekliği hatırlanır (kaydırma çubuğu sıçramaz). Yer tutucu yükseklikler telefon/masaüstü ölçümlerinden yuvarlanmıştır. */
+@layer components {
+  main > section:nth-of-type(n + 2) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+  main > section#dersler {
+    contain-intrinsic-size: auto 1100px;
+  }
+  main > section#medreseler {
+    contain-intrinsic-size: auto 1300px;
+  }
+  [data-kabuk='alt-bilgi'] {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 800px;
+  }
+}

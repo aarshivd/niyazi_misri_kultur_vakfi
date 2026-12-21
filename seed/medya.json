@@ -1,0 +1,144 @@
+{
+  "_not": "Dosyalar Medya koleksiyonuna bu alt metinlerle yüklenir: `klasor` yoksa assets/images, `klasor: logo` ise assets/logo. `decorative: true` = süs görseli (alt metin boş kalır). sis.webp burada yoktur: CSS dokusudur, public/textures altına kopyalanır. Görseller onaylı tasarımdan kırpılmış yer tutuculardır; vakfın gerçek fotoğraflarıyla değiştirilecektir.",
+  "kayitlar": [
+    {
+      "dosya": "hero-malatya.webp",
+      "alt": {
+        "tr": "Gün batımında tarihi medrese ve minare"
+      },
+      "decorative": false,
+      "kullanim": "Ana gösterim; Medreseler ve Kayıt ve İletişim sayfa başlığı"
+    },
+    {
+      "dosya": "hero-mavi.webp",
+      "alt": {
+        "tr": "Akşam ışığında tarihi medrese ve minare"
+      },
+      "decorative": false,
+      "kullanim": "Vakfımız ve Programlar sayfa başlığı; ana sayfa ders bölümü zemini"
+    },
+    {
+      "dosya": "gunbatimi.webp",
+      "alt": {
+        "tr": ""
+      },
+      "decorative": true,
+      "kullanim": "Geniş bant ve çağrı kutusu zemini (süs)"
+    },
+    {
+      "dosya": "film.webp",
+      "alt": {
+        "tr": ""
+      },
+      "decorative": true,
+      "kullanim": "Tanıtım filmi kartı zemini (süs)"
+    },
+    {
+      "dosya": "kutuphane.webp",
+      "alt": {
+        "tr": "Kütüphanede Risale-i Nur ciltleri ve kandil"
+      },
+      "decorative": false,
+      "kullanim": "Ana sayfa Risale-i Nur bölümü, Risale-i Nur sayfa başlığı"
+    },
+    {
+      "dosya": "medrese.webp",
+      "alt": {
+        "tr": "Tarihi medrese binası"
+      },
+      "decorative": false,
+      "kullanim": "Vakıf Merkezi fotoğrafı, kayıt kartı, umumi ders"
+    },
+    {
+      "dosya": "hizmet-1.webp",
+      "alt": {
+        "tr": "Açık duran bir kitap"
+      },
+      "decorative": false,
+      "kullanim": "Hizmet kartı: Risale-i Nur Dersleri"
+    },
+    {
+      "dosya": "hizmet-3.webp",
+      "alt": {
+        "tr": "Tepedeki cami ve şehir manzarası"
+      },
+      "decorative": false,
+      "kullanim": "Hizmet kartı: Medreseler; Darende Medresesi"
+    },
+    {
+      "dosya": "hizmet-5.webp",
+      "alt": {
+        "tr": "Gün batımında şehir manzarası"
+      },
+      "decorative": false,
+      "kullanim": "Hizmet kartı: Kültür ve Sohbet"
+    },
+    {
+      "dosya": "kitaplar.webp",
+      "alt": {
+        "tr": "Masada Risale-i Nur ciltleri"
+      },
+      "decorative": false,
+      "kullanim": "Hizmet kartı: Gençlik ve Öğrenci; Gençlik Medresesi; gençlik dersleri"
+    },
+    {
+      "dosya": "cami-mavi.webp",
+      "alt": {
+        "tr": "Akşam ışığında cami ve minare"
+      },
+      "decorative": false,
+      "kullanim": "Yeşilyurt Medresesi; mahalle dersi; duyuru kapağı"
+    },
+    {
+      "dosya": "minare.webp",
+      "alt": {
+        "tr": "Gün batımında minare ve dağlar"
+      },
+      "decorative": false,
+      "kullanim": "Hizmet kartı: Kur'an-ı Kerim; Akçadağ Medresesi"
+    },
+    {
+      "dosya": "dag-mavi.webp",
+      "alt": {
+        "tr": "Dağların önünde minare"
+      },
+      "decorative": false,
+      "kullanim": "Doğanşehir Medresesi"
+    },
+    {
+      "dosya": "gunes.webp",
+      "alt": {
+        "tr": "Şehrin üzerinde doğan güneş"
+      },
+      "decorative": false,
+      "kullanim": "Hekimhan Ders Halkası; Yaz ve Yarıyıl Programları"
+    },
+    {
+      "dosya": "amblem.svg",
+      "klasor": "logo",
+      "alt": {
+        "tr": "Niyazi Mısri Kültür Vakfı amblemi"
+      },
+      "decorative": false,
+      "kullanim": "Logo (koyu zemin): üst çubuk, alt bilgi, telefon menüsü"
+    },
+    {
+      "dosya": "uygulama-simgesi-512.png",
+      "klasor": "logo",
+      "alt": {
+        "tr": ""
+      },
+      "decorative": true,
+      "kullanim": "Uygulama ve tarayıcı simgesi kaynağı (192, 180, 32 px boyutları bundan üretilir)"
+    },
+    {
+      "dosya": "paylasim-1200x630.png",
+      "klasor": "logo",
+      "alt": {
+        "tr": "Niyazi Mısri Kültür Vakfı — Malatya · Risale-i Nur hizmetinde"
+      },
+      "decorative": false,
+      "kullanim": "Sosyal medyada paylaşım görseli (öntanımlı)"
+    }
+  ]
+}

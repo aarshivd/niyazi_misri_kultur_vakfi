@@ -1,0 +1,23 @@
+/* Ana sayfa · Risale-i Nur tanıtımı (#risale). Kaynak: design/reference.css `.arch`. Cilt görünümü ortak `WorkCover` bileşenindedir
+   (`components/icerik/WorkCover.css`); burada yalnızca kemer çerçevesi ve cilt rafındaki yükselme etkisi kalır. */
+
+.rn-kemer::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 290px 290px 18px 18px;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent);
+  pointer-events: none;
+}
+
+/* .book:hover .cover */
+.rn-kitap:hover .cilt,
+.rn-kitap:focus-visible .cilt {
+  transform: translateY(-4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .rn-kitap:hover .cilt,
+  .rn-kitap:focus-visible .cilt {
+    transform: none;
+  }
+}

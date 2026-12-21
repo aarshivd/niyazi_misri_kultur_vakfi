@@ -1,0 +1,163 @@
+/*
+  Niyazi Mısri Kültür Vakfı · Tailwind CSS v4 teması
+  ----------------------------------------------------
+  Kullanım: src/app/(frontend)/globals.css dosyasında
+      @import "tailwindcss";
+      @import "./theme.css";        ← bu dosyanın kopyası
+  Değerlerin kaynağı design/reference.css'tir; bu dosya onları Tailwind belirteçlerine çevirir.
+  Çelişki görürseniz reference.css doğrudur, bu dosyayı düzeltin.
+
+  Kırılımlar tasarımla birebir eşlenmiştir (mobil öncelikli):
+      (öntanımlı)  ≤ 700px   telefon            → tasarımdaki "telefon" ekranları (390 genişlik)
+      md:          ≥ 701px   tablet ve üstü
+      lg:          ≥ 1101px  geniş tablet ve üstü
+      xl:          ≥ 1241px  masaüstü           → tasarımdaki "masaüstü" ekranları (1440 genişlik)
+  reference.css'teki  @container site (max-width:700px)  kuralları  max-md:  ile,
+  (max-width:1100px) kuralları  max-lg:  ile, (max-width:1240px) kuralları  max-xl:  ile yazılır.
+*/
+
+@theme {
+  /* ---- kırılımlar (Tailwind'in öntanımlı sm/md/lg/xl/2xl değerleri yerine) ---- */
+  --breakpoint-*: initial;
+  --breakpoint-md: 43.8125rem;   /* 701px  */
+  --breakpoint-lg: 68.8125rem;   /* 1101px */
+  --breakpoint-xl: 77.5625rem;   /* 1241px */
+
+  /* ---- renkler ---- */
+  --color-gold: #E6B872;
+  --color-gold-hi: color-mix(in oklab, #E6B872 78%, #fff);
+  --color-gold-ink: #7A5719;          /* açık zeminde altın yazı (eyebrow, kategori) */
+  --color-cream: #F1E0C4;             /* tarih rozeti zemini */
+  --color-on-gold: #1B160D;           /* altın düğme üzerindeki yazı */
+
+  --color-ink: #101917;               /* açık zeminde ana metin */
+  --color-ink-2: #3D4A47;
+  --color-ink-3: #56625F;
+
+  --color-night: #0E1714;             /* koyu bölüm zemini (Zümrüt tema) */
+  --color-night-2: #12201B;
+  --color-night-3: #1A2B25;
+  --color-hero: #0A110E;              /* ana gösterim zemini */
+  --color-sheet: #101C17;             /* telefonda alttan açılan menü */
+
+  --color-mist: #E3EBF1;              /* açık bölüm zemini (sis fotoğrafıyla) */
+  --color-flow: #EEF2F5;              /* Faaliyet akışı zemini */
+  --color-drawer: #FBFAF7;            /* ders/medrese paneli zemini */
+
+  --color-ok-bg: #DCEFE3;             /* "Kayıtlar açık" rozeti */
+  --color-ok: #1C5A39;
+
+  /* ders türleri */
+  --color-type-umumi: #B5832F;
+  --color-type-mahalle: #2E7D5B;
+  --color-type-genclik: #3A62A8;
+  --color-type-kuran: #8A4B9C;
+
+  /* duyuru kategorileri (zemin / yazı) */
+  --color-cat-duyuru-bg: #EDF1EE;   --color-cat-duyuru: #2B4A39;
+  --color-cat-kayit-bg: #F4EBDA;    --color-cat-kayit: #654713;
+  --color-cat-etkinlik-bg: #E4EAF5; --color-cat-etkinlik: #2D4A7A;
+  --color-cat-haber-bg: #EEE8F3;    --color-cat-haber: #5A3A6E;
+  --color-cat-faaliyet-bg: #E7F0EF; --color-cat-faaliyet: #22544E;
+
+  /* ---- yazı tipleri (yerel @font-face: globals.css) ---- */
+  --font-serif: "Playfair Display", "Playfair Display Fallback", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-arabic-display: "Amiri", "Amiri Fallback", serif;
+  --font-arabic: "Noto Sans Arabic", "Noto Sans Arabic Fallback", sans-serif;
+
+  /* ---- yazı ölçeği (masaüstü; telefon değerleri yorumda) ---- */
+  --text-hero: 104px;     --text-hero--line-height: 1.06;     /* lg-altı 84px, telefon 46px */
+  --text-page: 80px;      --text-page--line-height: 1.04;     /* lg-altı 64px, telefon 44px */
+  --text-section: 56px;   --text-section--line-height: 1.08;  /* telefon 36px */
+  --text-h2: 52px;        --text-h2--line-height: 1.1;        /* telefon 34px */
+  --text-lead: 20px;      --text-lead--line-height: 1.6;      /* telefon 16.5px */
+  --text-prose: 18.5px;   --text-prose--line-height: 1.78;    /* telefon 16.5px / 1.72 */
+  --text-body: 17px;      --text-body--line-height: 1.6;      /* telefon 16px */
+  --text-eyebrow: 14.5px; --text-eyebrow--line-height: 1.2;   /* telefon 12.5px */
+  --tracking-eyebrow: .24em;                                   /* telefon .2em */
+
+  /* ---- köşeler ve gölgeler ---- */
+  --radius-glass: 24px;
+  --radius-glass-dark: 26px;
+  --radius-badge: 14px;
+  --radius-media: 16px;
+  --radius-sheet: 26px;
+  --shadow-glass: 0 30px 60px rgba(38, 58, 76, .12);
+  --shadow-card: 0 30px 60px rgba(0, 0, 0, .34);
+
+  /* ---- kapsayıcı ---- */
+  --container-site: 1440px;
+}
+
+/* Tema değişkenlerini RTL'de Arapça yazı tiplerine çevir (reference.css: .site[dir=rtl]) */
+@layer base {
+  html { background: var(--color-night); }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.6;
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  @media (width < 43.8125rem) { body { font-size: 16px; } }
+
+  [dir="rtl"] {
+    --font-serif: "Amiri", "Playfair Display", "Noto Sans Arabic", "Amiri Fallback", "Playfair Display Fallback", "Noto Sans Arabic Fallback", serif;
+    --font-sans: "Noto Sans Arabic", "Inter", "Noto Sans Arabic Fallback", "Inter Fallback", system-ui, sans-serif;
+  }
+  /* Arapça sayfada Türkçeye düşen metin (`lang="tr"` ile işaretlenir) LTR sayfadaki gibi tamamen Inter/Playfair ile çizilir: aksi hâlde Latin harfler Noto'dan, ı ş ğ İ Ş Ğ ise başka yazı tipinden
+     gelir ve bir sözcük içinde yazı tipleri karışırdı. Değişkenler `lang` taşıyan öğenin kendisinde yeniden tanımlanır (`dilOznitelikleri` `lang` ile sınıfı aynı öğeye yazar). */
+  [dir="rtl"] :lang(tr) {
+    --font-serif: "Playfair Display", "Playfair Display Fallback", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  /* Arapça olmayan sayfalarda Arapça web yazı tipleri sayfa yüklenene kadar istenmez: `ArapcaYaziTipiYukleyici` yükleme sonrası `data-yazi-tam` ekler.
+     Aile zincirinde adı ("Amiri", "Noto Sans Arabic") geçmeyen yüz hiç indirilmez, bu yüzden bu adlar burada YAZILMAZ; o ana kadar sistemin Arapça yazı tipi kullanılır (ekran altı metin, CLS 0). Arapça sayfada (rtl) geçerli değildir. */
+  html:not([dir="rtl"]):not([data-yazi-tam]) {
+    --font-arabic-display: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Times New Roman", serif;
+    --font-arabic: "Segoe UI", Tahoma, "Geeza Pro", system-ui, sans-serif;
+  }
+  [dir="rtl"] * { letter-spacing: 0 !important; }
+  [dir="rtl"] em { font-style: normal; }
+  [dir="rtl"] :is(h1, h2, h3) { line-height: 1.35; }
+
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+/* Sayfa kapsayıcısı: .wrap (1440 en fazla; 60 / 40 / 20px yan boşluk) */
+@utility wrap {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: 60px;
+  position: relative;
+  @media (width < 77.5625rem) { padding-inline: 40px; }
+  @media (width < 43.8125rem) { padding-inline: 20px; }
+}
+
+/* Cam yüzeyler (açık ve koyu) */
+@utility glass {
+  background: rgba(255, 255, 255, .64);
+  border: 1px solid rgba(255, 255, 255, .9);
+  backdrop-filter: blur(18px) saturate(140%);
+  border-radius: var(--radius-glass);
+  box-shadow: var(--shadow-glass);
+}
+@utility glass-dark {
+  background: rgba(255, 255, 255, .045);
+  border: 1px solid rgba(255, 255, 255, .12);
+  backdrop-filter: blur(14px);
+  border-radius: var(--radius-glass-dark);
+}
+
+/*
+  Geri kalan bileşen stilleri (düğme, çip, rozet, kart, panel, sekme çubuğu…) React bileşeni olarak
+  yazılır; ölçüleri docs/03-tasarim-sistemi.md ve reference.css'teki aynı adlı sınıflardan alınır.
+*/

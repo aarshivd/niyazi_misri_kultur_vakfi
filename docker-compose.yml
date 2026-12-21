@@ -1,0 +1,24 @@
+# Yerel geliştirme veritabanı. Çalıştırma: docker compose up -d
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: niyazimisri
+      POSTGRES_PASSWORD: niyazimisri
+      POSTGRES_DB: niyazimisri
+      TZ: Europe/Istanbul
+    ports:
+      - "5433:5432"  # yerelde 5432 genelde başka bir PostgreSQL tarafından kullanılır
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # İlk açılışta test veritabanını da oluşturur (birim zaten varsa çalışmaz; o durumda: docker compose down -v)
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/01-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U niyazimisri -d niyazimisri"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

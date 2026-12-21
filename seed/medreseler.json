@@ -1,0 +1,332 @@
+{
+  "_not": "`location.lat` / `location.lng` ilçe merkezine yakın ÖRNEK koordinattır (gerçek medrese konumu değildir); panelden düzeltilir. Bu değerler `pnpm denetle:konum` testinde \"sayfada geçmemesi gereken\" değerler olarak kullanılır. `services` boşsa panelde hizmetler derslerden türetilir. `photos` medya dosya adlarıdır.",
+  "kayitlar": [
+    {
+      "slug": "merkez",
+      "name": {
+        "tr": "Vakıf Merkezi",
+        "ar": "مقر الوقف"
+      },
+      "district": "battalgazi",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.42597,
+        "lng": 38.36257
+      },
+      "photos": [
+        "medrese.webp",
+        "kutuphane.webp",
+        "kitaplar.webp"
+      ],
+      "about": {
+        "tr": "Vakfımızın merkezi. Haftalık umumi ders, mahalle dersi ve Kur'an-ı Kerim eğitimi burada yapılır; aylık umumi dersler de bu medresede toplanır."
+      },
+      "cardTag": {
+        "tr": "Umumi ders · Kur'an-ı Kerim"
+      },
+      "cardTime": {
+        "tr": "Salı 20.00"
+      },
+      "services": [
+        {
+          "name": {
+            "tr": "Haftalık umumi ders"
+          },
+          "time": {
+            "tr": "Salı 20.00"
+          }
+        },
+        {
+          "name": {
+            "tr": "Mahalle dersi"
+          },
+          "time": {
+            "tr": "Pazartesi 19.30"
+          }
+        },
+        {
+          "name": {
+            "tr": "Kur'an-ı Kerim eğitimi"
+          },
+          "time": {
+            "tr": "Cumartesi 10.00"
+          }
+        },
+        {
+          "name": {
+            "tr": "Aylık umumi ders"
+          },
+          "time": {
+            "tr": "Ayda bir pazar, 14.00"
+          }
+        },
+        {
+          "name": {
+            "tr": "Sohbet ve ziyaret"
+          },
+          "time": {
+            "tr": "[Ziyaret saatleri]"
+          }
+        },
+        {
+          "name": {
+            "tr": "Gençlere yönlendirme"
+          },
+          "time": {
+            "tr": "Lise ve üniversite programları"
+          }
+        }
+      ],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 1,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "yesilyurt",
+      "name": {
+        "tr": "Yeşilyurt Medresesi",
+        "ar": "مدرسة يشيل يورت"
+      },
+      "district": "yesilyurt",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.30007,
+        "lng": 38.24587
+      },
+      "photos": [
+        "cami-mavi.webp",
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Mahalle dersi"
+      },
+      "cardTime": {
+        "tr": "Çarşamba 19.30"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 2,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "genclik",
+      "name": {
+        "tr": "Gençlik Medresesi",
+        "ar": "مدرسة الشباب"
+      },
+      "district": "yesilyurt",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.30624,
+        "lng": 38.23376
+      },
+      "photos": [
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Gençlik ve öğrenci"
+      },
+      "cardTime": {
+        "tr": "Cuma 19.30"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 3,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "darende",
+      "name": {
+        "tr": "Darende Medresesi"
+      },
+      "district": "darende",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.55007,
+        "lng": 37.50337
+      },
+      "photos": [
+        "hizmet-3.webp",
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Umumi ders"
+      },
+      "cardTime": {
+        "tr": "Pazar 14.00"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 4,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "akcadag",
+      "name": {
+        "tr": "Akçadağ Medresesi"
+      },
+      "district": "akcadag",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.34147,
+        "lng": 37.96807
+      },
+      "photos": [
+        "minare.webp",
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Köy dersleri"
+      },
+      "cardTime": {
+        "tr": "Cumartesi 14.00"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 5,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "dogansehir",
+      "name": {
+        "tr": "Doğanşehir Medresesi"
+      },
+      "district": "dogansehir",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.09627,
+        "lng": 37.87587
+      },
+      "photos": [
+        "dag-mavi.webp",
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Umumi ders"
+      },
+      "cardTime": {
+        "tr": "Ayda bir pazar"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 6,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "hekimhan",
+      "name": {
+        "tr": "Hekimhan Ders Halkası"
+      },
+      "district": "hekimhan",
+      "neighborhood": "[Mahalle]",
+      "location": {
+        "lat": 38.81897,
+        "lng": 37.92727
+      },
+      "photos": [
+        "gunes.webp",
+        "kitaplar.webp",
+        "kutuphane.webp"
+      ],
+      "about": {
+        "tr": ""
+      },
+      "cardTag": {
+        "tr": "Mahalle dersi"
+      },
+      "cardTime": {
+        "tr": "Perşembe 19.30"
+      },
+      "services": [],
+      "contactName": "[Ad Soyad]",
+      "contactConsent": true,
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "visitingHours": {
+        "tr": "[Ziyaret saatleri]"
+      },
+      "order": 7,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    }
+  ]
+}

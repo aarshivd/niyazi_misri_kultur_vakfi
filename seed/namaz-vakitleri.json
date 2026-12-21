@@ -1,0 +1,27 @@
+{
+  "_not": "YALNIZCA geliştirme ve test içindir (tasarım anı: 27 Ekim 2026, Malatya · Merkez). Yayında bu koleksiyonu iş doldurur; seed betiği `APP_ENV` `staging` veya `production` iken bu dosyayı yüklemez.",
+  "kayitlar": [
+    {
+      "place": "merkez",
+      "date": "2026-10-27",
+      "imsak": "05:19",
+      "gunes": "06:41",
+      "ogle": "12:16",
+      "ikindi": "15:12",
+      "aksam": "17:40",
+      "yatsi": "18:57",
+      "source": "diyanet"
+    },
+    {
+      "place": "merkez",
+      "date": "2026-10-28",
+      "imsak": "05:20",
+      "gunes": "06:42",
+      "ogle": "12:16",
+      "ikindi": "15:11",
+      "aksam": "17:39",
+      "yatsi": "18:56",
+      "source": "diyanet"
+    }
+  ]
+}

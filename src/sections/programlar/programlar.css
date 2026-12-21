@@ -1,0 +1,11 @@
+/* Yapışkan filtre çubuğu (.pbar) odaklanan öğeyi örtmesin (WCAG 2.4.11): sayfa kaydırması çubuğun altında bitsin.
+   Masaüstü: çubuk ~72 px (üstte yapışık). Telefon: üst çubuk 61 px + çubuk ~175 px (dönem + çipler + ilçe); biraz pay. */
+html:has(.program-cubugu) {
+  scroll-padding-top: 90px;
+}
+
+@media (max-width: 700px) {
+  html:has(.program-cubugu) {
+    scroll-padding-top: 250px;
+  }
+}

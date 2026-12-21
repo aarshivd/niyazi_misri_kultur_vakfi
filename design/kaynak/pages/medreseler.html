@@ -1,0 +1,127 @@
+<section class="phero">
+<div class="phero-bg bg-med" role="img" aria-label="Gün batımında tarihi medrese ve minare"></div>
+<div class="wrap">
+<nav class="crumb" aria-label="Sayfa yolu"><a href="@@L_HOME@@">Ana Sayfa</a><svg class="ico"><use href="#i-right"></use></svg><span aria-current="page">Medreseler</span></nav>
+<p class="eyebrow">MALATYA GENELİNDE</p>
+<h1>Medreselerimiz</h1>
+<p class="lead">Merkezden köylere ders ve sohbet mekânlarımız. İlçenizi seçin; bir medreseye dokunduğunuzda hizmetleri, haftalık programı ve konumu yandan açılan panelde görünür.</p>
+</div>
+</section>
+
+<section class="sec med" style="padding-top:44px">
+<div class="wrap">
+<div class="mtool">
+<label class="msearch"><svg class="ico"><use href="#i-search"></use></svg><input type="search" placeholder="Medrese, mahalle veya ilçe arayın" aria-label="Medrese ara"></label>
+<button class="near2" type="button"><svg class="ico"><use href="#i-locate"></use></svg>Bana en yakın</button>
+</div>
+<div class="dchips mpage-d" role="group" aria-label="İlçe seçimi">
+<sc-for list="{{districts}}" as="d" hint-placeholder-count="14">
+<button type="button" class="{{d.cls}}" aria-pressed="{{d.pressed}}" onClick="{{d.pick}}">{{d.label}}</button>
+</sc-for>
+</div>
+<div class="mlayout">
+<div class="mcol">
+<sc-for list="{{mpage}}" as="m" hint-placeholder-count="5">
+<article class="{{m.cls}}">
+<div class="ph {{m.ph}}"></div>
+<div class="mb">
+<span class="dtag">{{m.distName}}</span>
+<h3><button class="mlink" type="button" onClick="{{m.open}}">{{m.name}}</button></h3>
+<p class="addr"><svg class="ico"><use href="#i-pin"></use></svg>{{m.addr}}</p>
+<div class="mtags"><span class="tag">{{m.tag}}</span><span class="tag t2">{{m.when}}</span></div>
+</div>
+<div class="row">
+<button class="pri" type="button" onClick="{{m.open}}">Medreseyi İncele</button>
+<a href="#" aria-label="{{m.routeLabel}}"><svg class="ico"><use href="#i-map"></use></svg>Haritada aç</a>
+<a href="#" aria-label="{{m.callLabel}}"><svg class="ico"><use href="#i-phone"></use></svg>Ara</a>
+</div>
+</article>
+</sc-for>
+<sc-if value="{{noMpage}}" hint-placeholder-val="{{false}}">
+<div class="gd mempty"><p>{{noMedText}}</p><a href="#">WhatsApp'tan bilgi alın <svg class="ico"><use href="#i-arrow"></use></svg></a></div>
+</sc-if>
+</div>
+<div class="mside">
+<div class="gd mapc mapbig">
+<div class="mapc-hd"><span>MALATYA · 13 İLÇE</span><span>Haritada ilçeye dokunun</span></div>
+@@MAP@@
+<div class="mapc-ft"><span><i></i>Medrese ve ders mekânı</span><span>Harita verisi: geoBoundaries (CC BY 4.0)</span></div>
+</div>
+<div class="gd mweek">
+<div class="mw-hd"><h3>Bu hafta medreselerde</h3><a class="more" href="@@L_PROG@@">Tüm program <svg class="ico"><use href="#i-arrow"></use></svg></a></div>
+<ul class="mw-list">
+<sc-for list="{{medWeek}}" as="w" hint-placeholder-count="5">
+<li><a href="@@L_PROG@@"><span class="dbadge"><b>{{w.d}}</b><span>{{w.ds}}</span></span><span class="mw-tx"><span class="{{w.tcls}}">{{w.tag}}</span><b>{{w.title}}</b><span class="s">{{w.mname}} · {{w.time}}</span></span><svg class="ico"><use href="#i-right"></use></svg></a></li>
+</sc-for>
+</ul>
+<sc-if value="{{noMedWeek}}" hint-placeholder-val="{{false}}"><p class="mw-empty">Bu hafta seçtiğiniz ilçede ders bulunmuyor.</p></sc-if>
+</div>
+<div class="gd visit">
+<svg class="ico"><use href="#i-mosque"></use></svg>
+<div><b>Tam konum haritalar uygulamasında</b><span>Sayfada ilçe ve mahalle yer alır; "Haritada aç" düğmesi medresenin tam konumunu açar.</span></div>
+<a class="btn btn-gold btn-sm" href="@@L_ILETISIM@@">İletişim</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<sc-if value="{{medreseOpen}}" hint-placeholder-val="{{false}}">
+<button class="dscrim" type="button" aria-label="Medrese ayrıntılarını kapat" onClick="{{closeMedrese}}"></button>
+<aside class="drawer mdr" role="dialog" aria-modal="true" aria-label="{{medrese.name}} ayrıntıları">
+<div class="dr-ph {{medrese.ph}}"><span class="grab2" aria-hidden="true"></span><button class="icon-btn" type="button" aria-label="Kapat" onClick="{{closeMedrese}}"><svg class="ico"><use href="#i-close"></use></svg></button></div>
+<div class="dr-bd">
+<span class="dtag">{{medrese.distName}}</span>
+<h2>{{medrese.name}}</h2>
+<p class="addr"><svg class="ico"><use href="#i-pin"></use></svg><span>{{medrese.addr}}</span><span class="q">Tam konum haritalar uygulamasında</span></p>
+<p class="dr-about">{{medrese.about}}</p>
+<div class="dr-acts">
+<a class="pri" href="#" aria-label="{{medrese.routeLabel}}"><svg class="ico"><use href="#i-map"></use></svg>Haritada Aç</a>
+<a href="#" aria-label="{{medrese.waLabel}}"><svg class="ico"><use href="#i-wa"></use></svg>WhatsApp</a>
+<a href="#" aria-label="{{medrese.callLabel}}"><svg class="ico"><use href="#i-phone"></use></svg>Ara</a>
+<button type="button"><svg class="ico"><use href="#i-share"></use></svg>Paylaş</button>
+</div>
+<p class="dr-sub">BU MEDRESEDE</p>
+<ul class="pv-svc">
+<sc-for list="{{medrese.services}}" as="v" hint-placeholder-count="4">
+<li><svg class="ico"><use href="#i-check"></use></svg><b>{{v.t}}</b><span>{{v.w}}</span></li>
+</sc-for>
+</ul>
+<p class="dr-sub">HAFTALIK PROGRAM</p>
+<div class="pv-week">
+<sc-for list="{{mpWeek}}" as="w" hint-placeholder-count="7">
+<div class="{{w.cls}}">
+<b>{{w.long}}</b>
+<div>
+<sc-for list="{{w.items}}" as="l" hint-placeholder-count="1">
+<p><span class="t">{{l.time}}</span><span class="n">{{l.title}}</span><small>Okunan eser: {{l.book}}</small></p>
+</sc-for>
+<sc-if value="{{w.none}}" hint-placeholder-val="{{false}}"><p class="none">Ders yok</p></sc-if>
+</div>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{hasMpMonth}}" hint-placeholder-val="{{true}}">
+<p class="dr-sub">AYLIK VE DÖNEMLİK</p>
+<ul class="pv-month">
+<sc-for list="{{mpMonth}}" as="l" hint-placeholder-count="2">
+<li><span class="dbadge"><b>{{l.d}}</b><span>{{l.m}}</span></span><div><b>{{l.title}}</b><small>{{l.when}}</small></div></li>
+</sc-for>
+</ul>
+</sc-if>
+<p class="dr-sub">FOTOĞRAFLAR</p>
+<div class="pv-gal">
+<sc-for list="{{medrese.photos}}" as="g" hint-placeholder-count="3">
+<div class="{{g.ph}}" role="img" aria-label="Medreseden bir fotoğraf"></div>
+</sc-for>
+</div>
+<p class="dr-sub">İLETİŞİM</p>
+<ul class="dr-rows">
+<li><svg class="ico"><use href="#i-user"></use></svg><span>Sorumlu</span><b>[Ad Soyad]</b></li>
+<li><svg class="ico"><use href="#i-phone"></use></svg><span>Telefon</span><b>[Telefon]</b></li>
+<li><svg class="ico"><use href="#i-clock"></use></svg><span>Ziyaret</span><b>[Saatler]</b></li>
+</ul>
+<a class="dr-link" href="@@L_KAYIT@@">Lise, üniversite ve Kur'an-ı Kerim kayıtları için Kayıt ve İletişim <svg class="ico"><use href="#i-arrow"></use></svg></a>
+</div>
+</aside>
+</sc-if>

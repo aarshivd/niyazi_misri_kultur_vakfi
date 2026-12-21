@@ -1,0 +1,28 @@
+/* Ortak takvim bandı (ana sayfa + Programlar): çok katmanlı örtü gradyanı Tailwind ile yazılamaz. */
+
+/* reference.css .band::before (telefonda dikey, ≥701 px'te yatay; renk tonu tema belirteci: rgba(7,9,9,a) ≈ --overlay-rgb) */
+.ders-bant-ort {
+  --ders-yon: 90deg;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(var(--overlay-rgb) / 0.5) 0%,
+    rgb(var(--overlay-rgb) / 0.9) 70%
+  );
+}
+@media (min-width: 701px) {
+  .ders-bant-ort {
+    background: linear-gradient(
+      var(--ders-yon),
+      rgb(var(--overlay-rgb) / 0.9) 0%,
+      rgb(var(--overlay-rgb) / 0.66) 38%,
+      rgb(var(--overlay-rgb) / 0.08) 66%,
+      rgb(var(--overlay-rgb) / 0) 100%
+    );
+  }
+}
+
+[dir='rtl'] .ders-bant-ort {
+  --ders-yon: 270deg;
+}

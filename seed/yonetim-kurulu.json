@@ -1,0 +1,50 @@
+{
+  "_not": "Vakfın verdiği adlarla değiştirilir.",
+  "kayitlar": [
+    {
+      "seedKey": "uye-1",
+      "name": "[Ad Soyad]",
+      "role": {
+        "tr": "Yönetim Kurulu Başkanı"
+      },
+      "photo": null,
+      "order": 1
+    },
+    {
+      "seedKey": "uye-2",
+      "name": "[Ad Soyad]",
+      "role": {
+        "tr": "Başkan Yardımcısı"
+      },
+      "photo": null,
+      "order": 2
+    },
+    {
+      "seedKey": "uye-3",
+      "name": "[Ad Soyad]",
+      "role": {
+        "tr": "Genel Sekreter"
+      },
+      "photo": null,
+      "order": 3
+    },
+    {
+      "seedKey": "uye-4",
+      "name": "[Ad Soyad]",
+      "role": {
+        "tr": "Sayman"
+      },
+      "photo": null,
+      "order": 4
+    },
+    {
+      "seedKey": "uye-5",
+      "name": "[Ad Soyad]",
+      "role": {
+        "tr": "Üye"
+      },
+      "photo": null,
+      "order": 5
+    }
+  ]
+}

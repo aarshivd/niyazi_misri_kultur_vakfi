@@ -1,0 +1,24 @@
+allowBuilds:
+  "@parcel/watcher": false
+  "@swc/core": false
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@payloadcms/db-postgres@3.92.1'
+  - '@payloadcms/drizzle@3.92.1'
+  - '@payloadcms/graphql@3.92.1'
+  - '@payloadcms/next@3.92.1'
+  - '@payloadcms/richtext-lexical@3.92.1'
+  - '@payloadcms/translations@3.92.1'
+  - '@payloadcms/ui@3.92.1'
+  - payload@3.92.1
+  - '@payloadcms/plugin-cloud-storage@3.92.1'
+  - '@payloadcms/plugin-seo@3.92.1'
+  - '@payloadcms/storage-s3@3.92.1'
+# Geçişli bağımlılıklardaki bilinen yüksek/kritik güvenlik açıkları (pnpm audit --audit-level high; görev 20). Payload/serwist yamalı sürümü henüz istemiyor.
+overrides:
+  dompurify: '>=3.4.17'
+  happy-dom: '>=21.0.4'
+  '@serwist/turbopack>zod': '>=4.6.6'
+  '@serwist/build>zod': '>=4.6.6'

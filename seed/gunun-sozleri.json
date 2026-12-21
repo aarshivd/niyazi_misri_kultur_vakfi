@@ -1,0 +1,63 @@
+{
+  "_not": "Ana gösterim kartı `showInHero` işaretli vecizeyi, \"Risale-i Nur'dan\" kartı diğer vecizeyi kullanır (kaynakta \"Bediüzzaman\" geçen). Arapçada ayet ve hadiste meal gösterilmez; Arapça metin ve Arapça kaynak görünür. Risale-i Nur alıntısı iki cümleyi geçmez.",
+  "kayitlar": [
+    {
+      "seedKey": "vecize-niyazi-misri",
+      "kind": "vecize",
+      "arabicText": "",
+      "text": {
+        "tr": "Derman arardım derdime, derdim bana derman imiş."
+      },
+      "source": {
+        "tr": "Niyâzî-i Mısrî"
+      },
+      "translationSource": "",
+      "date": null,
+      "showInHero": true
+    },
+    {
+      "seedKey": "ayet-taha-114",
+      "kind": "ayet",
+      "arabicText": "وَقُلْ رَبِّ زِدْنِي عِلْمًا",
+      "text": {
+        "tr": "“Rabbim! İlmimi artır” de."
+      },
+      "source": {
+        "tr": "Tâhâ Sûresi, 114. âyet",
+        "ar": "سورة طه، الآية 114"
+      },
+      "translationSource": "Diyanet İşleri Başkanlığı meali",
+      "date": null,
+      "showInHero": false
+    },
+    {
+      "seedKey": "hadis-buhari-fezail-21",
+      "kind": "hadis",
+      "arabicText": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+      "text": {
+        "tr": "“Sizin en hayırlınız Kur'an'ı öğrenen ve öğretendir.”"
+      },
+      "source": {
+        "tr": "Buhârî, Fezâilü'l-Kur'ân, 21",
+        "ar": "صحيح البخاري، كتاب فضائل القرآن، 21"
+      },
+      "translationSource": "",
+      "date": null,
+      "showInHero": false
+    },
+    {
+      "seedKey": "vecize-hutbe-i-samiye",
+      "kind": "vecize",
+      "arabicText": "",
+      "text": {
+        "tr": "“Bizim düşmanımız cehil, zaruret, ihtilaftır. Bu üç düşmana karşı san'at, marifet, ittifak silahıyla cihad edeceğiz.”"
+      },
+      "source": {
+        "tr": "Bediüzzaman Said Nursî · Hutbe-i Şâmiye"
+      },
+      "translationSource": "",
+      "date": null,
+      "showInHero": false
+    }
+  ]
+}

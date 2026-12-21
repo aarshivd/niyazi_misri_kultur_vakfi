@@ -1,0 +1,20 @@
+/* Ana sayfa "Haftalık program" bölümü: Tailwind ile yazılamayan çok katmanlı gradyanlar (mantıksal yön: RTL'de aynalanır). */
+
+/* reference.css .salon::after */
+.ders-salon-ort {
+  --ders-yon: 90deg;
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      var(--ders-yon),
+      var(--color-night) 0%,
+      color-mix(in srgb, var(--color-night) 60%, transparent) 30%,
+      color-mix(in srgb, var(--color-night) 12%, transparent) 64%
+    ),
+    linear-gradient(0deg, var(--color-night) 2%, color-mix(in srgb, var(--color-night) 0%, transparent) 55%);
+}
+
+[dir='rtl'] .ders-salon-ort {
+  --ders-yon: 270deg;
+}

@@ -1,0 +1,75 @@
+/*
+  Niyazi Mısri Kültür Vakfı · hazır temalar ve ana gösterim tonları
+  -----------------------------------------------------------------
+  Panelden seçilir: Görünüm ve düzen → Tema / Ana gösterim tonu (docs/12-yonetim-paneli.md).
+  Kullanım: src/app/(frontend)/temalar.css olarak kopyalanır; globals.css'te theme.css'ten SONRA içe aktarılır:
+      @import "tailwindcss";
+      @import "./theme.css";
+      @import "./temalar.css";
+  Kök öğe:  <html data-tema="zumrut|lacivert|komur" data-ton="gunbatimi|mavisaat">   (öntanımlı: zumrut, gunbatimi)
+
+  Kurallar
+  - Yalnızca koyu zemin tonları ve ana gösterimdeki söz kartının camı değişir. Altın vurgu, açık bölümler, yazı
+    renkleri, yazı tipleri ve bütün ölçüler her temada aynıdır (onaylı tasarım korunur).
+  - Kaynak: reference.css → .site.t-lacivert, .site.t-komur, .h-mavisaat kuralları. Lacivert ve Kömür'deki --color-hero,
+    --color-sheet, --overlay-rgb ve --overlay-top-rgb değerleri o tonlardan türetilmiştir (Zümrüt'teki oranlarla);
+    tema matrisi testinden (docs/10) geçmeleri gerekir.
+  - reference.css'te sabit yazılmış koyu tonlar üretimde bu belirteçlerle yazılır, böylece tema değişince hiçbir yer
+    eski renkte kalmaz:
+      #0A110E                         → var(--color-hero)
+      #101C17                         → var(--color-sheet)
+      rgba(6,11,9,<a>)                → rgb(var(--overlay-rgb) / <a>)       (ana gösterim ve sayfa başlığı yan örtüsü)
+      rgba(4,8,7,<a>)                 → rgb(var(--overlay-top-rgb) / <a>)   (üstten ve telefondaki dikey örtü)
+    Zümrüt değerleri reference.css'tekinin aynısıdır; görsel karşılaştırma testleri Zümrüt ile yapılır.
+  - Ana gösterim örtü koyuluğu (Görünüm ve düzen → Ana gösterim, 40–80, öntanımlı 60) yan örtünün saydamlıklarını
+    --hero-overlay-k = koyuluk / 60 ile çarpar: rgb(var(--overlay-rgb) / min(1, calc(.84 * var(--hero-overlay-k, 1)))).
+  - Yeni tema eklemek kod değişikliğidir: buraya bir blok + Görünüm'deki seçenek + tema matrisi testi.
+*/
+
+:root {
+  /* Zümrüt (öntanımlı) — renkler theme.css'teki @theme ile aynı; burada yalnızca örtü belirteçleri */
+  --overlay-rgb: 6 11 9;
+  --overlay-top-rgb: 4 8 7;
+
+  /* Ana gösterim söz kartı — Gün batımı (öntanımlı): açık cam */
+  --qcard-bg: rgba(255, 246, 236, .5);
+  --qcard-border: rgba(255, 255, 255, .6);
+  --qcard-shadow: 0 30px 70px rgba(10, 8, 5, .26), inset 0 1px 0 rgba(255, 255, 255, .55);
+  --qcard-text: #1F1A14;
+  --qcard-cite: #3A3128;
+  --qcard-foot: #2A231B;
+  --qcard-rule: rgba(40, 30, 20, .16);
+  --qcard-mark: #A87528;
+}
+
+:root[data-tema="lacivert"] {
+  --color-night: #0B1520;
+  --color-night-2: #101D2B;
+  --color-night-3: #18293A;
+  --color-hero: #070E16;      /* türetilmiş */
+  --color-sheet: #0E1926;     /* türetilmiş */
+  --overlay-rgb: 4 9 14;      /* türetilmiş */
+  --overlay-top-rgb: 3 6 10;  /* türetilmiş */
+}
+
+:root[data-tema="komur"] {
+  --color-night: #111214;
+  --color-night-2: #17191C;
+  --color-night-3: #212428;
+  --color-hero: #0B0C0D;      /* türetilmiş */
+  --color-sheet: #141518;     /* türetilmiş */
+  --overlay-rgb: 7 8 8;       /* türetilmiş */
+  --overlay-top-rgb: 5 5 6;   /* türetilmiş */
+}
+
+/* Ana gösterim tonu: Mavi saat — koyu cam söz kartı (reference.css .h-mavisaat .qcard …) */
+:root[data-ton="mavisaat"] {
+  --qcard-bg: rgba(14, 26, 40, .36);
+  --qcard-border: rgba(255, 255, 255, .26);
+  --qcard-shadow: 0 30px 70px rgba(0, 0, 0, .3), inset 0 1px 0 rgba(255, 255, 255, .14);
+  --qcard-text: #fff;
+  --qcard-cite: rgba(255, 255, 255, .9);
+  --qcard-foot: rgba(255, 255, 255, .9);
+  --qcard-rule: rgba(255, 255, 255, .2);
+  --qcard-mark: var(--color-gold);
+}

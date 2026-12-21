@@ -1,0 +1,26 @@
+{
+  "_not": "YALNIZCA görsel karşılaştırma testleri için (`pnpm seed --gorsel-test`, üretimde reddedilir). Onaylı ekranlarda görünen ve gerçek seed'de boş olan değerleri doldurur: WhatsApp kanalı ve sosyal medya düğmeleri, tanıtım filmi oynatma düğmesi, ders panelindeki \"Dersi veren [İsim]\" satırı (tüm derslere uygulanır). Bağlantılar örnektir, gerçek hesap değildir.",
+  "uygula": {
+    "site-settings": {
+      "whatsappChannel": "https://whatsapp.com/channel/ORNEK-KANAL",
+      "social": {
+        "youtube": "https://www.youtube.com/@ornek",
+        "instagram": "https://www.instagram.com/ornek",
+        "x": "https://x.com/ornek",
+        "facebook": "https://www.facebook.com/ornek"
+      },
+      "promoVideo": "https://www.youtube.com/watch?v=ORNEKVIDEO1"
+    },
+    "admin-settings": {
+      "languages": {
+        "en": true,
+        "ar": true,
+        "ku": true,
+        "zza": true
+      }
+    },
+    "lessons": {
+      "teacher": "[İsim]"
+    }
+  }
+}

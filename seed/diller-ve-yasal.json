@@ -1,0 +1,26 @@
+{
+  "_not": "Tekil kayıt `admin-settings` (Diller ve yasal metinler; yalnızca yönetici yazar ve yayınlar). `languages`: yayındaki diller (Türkçe her zaman açık). `*Markdown` alanları seed betiğinde Lexical zengin metne çevrilir (`legal.kvkk`, `legal.cookies`, `legal.imprint`). Yasal metinler TASLAKTIR; yayından önce hukukçu kontrolünden geçmeli.",
+  "veri": {
+    "languages": {
+      "en": true,
+      "ar": true,
+      "ku": true,
+      "zza": true
+    },
+    "legal": {
+      "kvkkMarkdown": {
+        "tr": "[Taslak — yayından önce hukukçu kontrolünden geçmeli]\n\n## Veri sorumlusu\n\nNiyazi Mısri Kültür Vakfı (\"Vakıf\"), Battalgazi / Malatya. İletişim: [E-posta] · [Telefon]\n\n## Bu sitede hangi veriler işlenir?\n\n- Bu sitede form bulunmaz; ziyaretçilerden ad, telefon veya e-posta gibi bilgiler toplanmaz.\n- **Bildirim aboneliği:** \"Bildirimleri Aç\" seçildiğinde tarayıcınızın ürettiği abonelik adresi ve seçtiğiniz dil, duyuru bildirimi göndermek amacıyla saklanır. Bildirimleri kapattığınızda bu kayıt silinir.\n- **Konum:** \"Bana en yakın\" düğmesine bastığınızda cihazınızın konumu yalnızca medreseleri yakınlığa göre sıralamak için sunucumuza gönderilir; kaydedilmez.\n- **Sunucu kayıtları:** Güvenlik amacıyla IP adresi ve istek bilgileri kısa süreli tutulabilir. [Saklama süresi]\n- **Yönetim paneli:** Panel kullanıcılarının ad ve e-posta bilgileri ile paneldeki işlemlerinin kaydı (değişiklik günlüğü, bir yıl saklanır) hesap yönetimi ve güvenlik için işlenir.\n\n## Kayıt görüşmeleri\n\nKayıtlar WhatsApp veya telefon görüşmesiyle yapılır. Görüşmede paylaştığınız bilgiler (ad, yaş, okul, ilçe ve mahalle, uygun gün ve saat; lise programında veli bilgisi) yalnızca kayıt ve program düzenlemesi amacıyla, Vakfın iç kurallarında belirlenen süre boyunca saklanır. [Saklama süresi]\n\n## Aktarım\n\nSite Hetzner'in Almanya veya Finlandiya'daki sunucularında barındırılır; görseller Cloudflare R2'de saklanır. [Yurt dışına aktarım dayanağı]\n\n## Haklarınız\n\n6698 sayılı Kanun'un 11. maddesindeki haklarınız için [E-posta] adresine yazabilirsiniz."
+      },
+      "cookiesMarkdown": {
+        "tr": "[Taslak — yayından önce hukukçu kontrolünden geçmeli]\n\nBu site yalnızca bir zorunlu çerez kullanır:\n\n- **NEXT_LOCALE** · seçtiğiniz dili hatırlamak için · 1 yıl\n\nZiyaretçi istatistiği, reklam veya izleme çerezi kullanılmaz.\n\nTanıtım filmi YouTube'un çerezsiz adresinden (youtube-nocookie.com) ve yalnızca oynatma düğmesine bastığınızda yüklenir; oynatma sırasında YouTube'un kendi kuralları geçerlidir.\n\nBildirim aboneliği ve sitenin uygulama gibi çalışması için tarayıcınızın yerel depolaması kullanılır; bunlar çerez değildir ve tarayıcı ayarlarından silinebilir."
+      },
+      "imprintMarkdown": {
+        "tr": "[Taslak — yayından önce gözden geçirilmeli]\n\n**Niyazi Mısri Kültür Vakfı**\n\nBattalgazi / Malatya · Telefon: [Telefon] · E-posta: [E-posta]\n\n**Kaynaklar:** Risale-i Nur sayfasındaki tarih ve eser bilgileri TDV İslâm Ansiklopedisi \"Said Nursî\" ve \"Risâle\" maddeleri ile Kültür ve Turizm Bakanlığı kaynaklıdır.\n\n**Harita verisi:** geoBoundaries (CC BY 4.0).\n\n**Fotoğraflar:** [Fotoğrafların sahibi]"
+      },
+      "updatedAt": "2026-10-27"
+    },
+    "translationStatus": {
+      "tr": "tamam"
+    }
+  }
+}

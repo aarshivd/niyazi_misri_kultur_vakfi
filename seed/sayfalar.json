@@ -1,0 +1,132 @@
+{
+  "_not": "Sayfalar koleksiyonu için TASLAK örnek: yayımlanmaz, blokların panelde nasıl göründüğünü gösterir (docs/12 → \"Yeni sayfalar ve bloklar\"). `contentMarkdown` Lexical'e çevrilir.",
+  "kayitlar": [
+    {
+      "title": {
+        "tr": "Örnek sayfa: Yaz Okulu"
+      },
+      "slug": "ornek-yaz-okulu",
+      "_status": "draft",
+      "layout": [
+        {
+          "blockType": "pageHero",
+          "eyebrow": {
+            "tr": "PROGRAMLAR"
+          },
+          "title": {
+            "tr": "Yaz Okulu"
+          },
+          "lead": {
+            "tr": "[Yaz okulunun kısa tanıtımı]"
+          },
+          "background": "photo",
+          "image": "hero-mavi.webp"
+        },
+        {
+          "blockType": "richText",
+          "contentMarkdown": {
+            "tr": "## Program\n\n[Programın amacı, süresi ve yeri buraya yazılır.]"
+          }
+        },
+        {
+          "blockType": "cards",
+          "title": {
+            "tr": "Neler yapıyoruz?"
+          },
+          "items": [
+            {
+              "title": {
+                "tr": "Okuma halkaları"
+              },
+              "text": {
+                "tr": "[Kısa açıklama]"
+              },
+              "image": "kitaplar.webp"
+            },
+            {
+              "title": {
+                "tr": "Sohbet ve gezi"
+              },
+              "text": {
+                "tr": "[Kısa açıklama]"
+              },
+              "image": "hizmet-3.webp"
+            },
+            {
+              "title": {
+                "tr": "Kur'an-ı Kerim"
+              },
+              "text": {
+                "tr": "[Kısa açıklama]"
+              },
+              "image": "minare.webp"
+            }
+          ]
+        },
+        {
+          "blockType": "steps",
+          "title": {
+            "tr": "Nasıl katılırım?"
+          },
+          "items": [
+            {
+              "title": {
+                "tr": "Bize yazın"
+              },
+              "text": {
+                "tr": "WhatsApp veya telefonla ulaşın."
+              }
+            },
+            {
+              "title": {
+                "tr": "Tanışma görüşmesi"
+              },
+              "text": {
+                "tr": "Size uygun grubu birlikte belirleyelim."
+              }
+            },
+            {
+              "title": {
+                "tr": "Programa katılın"
+              },
+              "text": {
+                "tr": "[Başlangıç tarihi]"
+              }
+            }
+          ]
+        },
+        {
+          "blockType": "faq",
+          "items": [
+            {
+              "question": {
+                "tr": "[Soru]"
+              },
+              "answer": {
+                "tr": "[Cevap]"
+              }
+            }
+          ]
+        },
+        {
+          "blockType": "callToAction",
+          "title": {
+            "tr": "Bilgi almak için bize yazın"
+          },
+          "text": {
+            "tr": "Sorularınızı WhatsApp hattımızdan yanıtlıyoruz."
+          },
+          "action": "whatsapp"
+        }
+      ],
+      "meta": {
+        "description": {
+          "tr": "[Sayfa açıklaması]"
+        }
+      },
+      "translationStatus": {
+        "tr": "taslak"
+      }
+    }
+  ]
+}

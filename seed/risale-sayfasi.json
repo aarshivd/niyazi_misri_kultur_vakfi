@@ -1,0 +1,298 @@
+{
+  "_not": "Metinler TDV İslâm Ansiklopedisi (\"Said Nursî\", \"Risâle\") ve Kültür ve Turizm Bakanlığı kaynaklıdır; Risale-i Nur metninden alıntı içermez. Tarihçede masaüstünde 8 durağın hepsi, telefonda ilk 3 durak görünür (\"Tüm tarihçeyi göster\").",
+  "veri": {
+    "heroLead": {
+      "tr": "Kur'an-ı Kerim'in iman hakikatlerini bu asrın insanının anlayacağı bir dille açıklayan eserler bütünü. Bu sayfa, Risale-i Nur'u ilk kez tanımak isteyenler için hazırlandı."
+    },
+    "whatIsMarkdown": {
+      "tr": "Risale-i Nur Külliyatı, Bediüzzaman Said Nursî'nin eserlerinin genel adıdır. Merkezinde Allah'ın varlığı ve birliği, peygamberlik, ahiret ve Kur'an'ın hakikati gibi iman esasları yer alır.\n\nBu hakikatleri taklitle değil; aklı ve kalbi birlikte ikna eden deliller, temsiller ve tefekkürle anlatır. Bu yüzden tahkiki iman, yani araştırarak ve delille kazanılan iman yolu olarak bilinir."
+    },
+    "facts": [
+      {
+        "icon": "user",
+        "label": {
+          "tr": "Yazarı"
+        },
+        "value": {
+          "tr": "Bediüzzaman Said Nursî"
+        }
+      },
+      {
+        "icon": "cal",
+        "label": {
+          "tr": "Yazıldığı dönem"
+        },
+        "value": {
+          "tr": "Büyük bölümü 1926–1949"
+        }
+      },
+      {
+        "icon": "book",
+        "label": {
+          "tr": "Dili"
+        },
+        "value": {
+          "tr": "Türkçe; bazı eserlerin aslı Arapça"
+        }
+      },
+      {
+        "icon": "lamp",
+        "label": {
+          "tr": "Yöntemi"
+        },
+        "value": {
+          "tr": "Delil, temsil ve tefekkürle tahkiki iman"
+        }
+      }
+    ],
+    "topicsLead": {
+      "tr": "Risale-i Nur'un ele aldığı ana başlıklar; her biri farklı eserlerde işlenir."
+    },
+    "topics": [
+      {
+        "icon": "star",
+        "title": {
+          "tr": "İman esasları"
+        },
+        "text": {
+          "tr": "Allah'a, peygamberlere, ahirete ve kadere iman; akli ve nakli delilleriyle."
+        }
+      },
+      {
+        "icon": "mushaf",
+        "title": {
+          "tr": "Kur'an'ın mucizeliği"
+        },
+        "text": {
+          "tr": "Kur'an'ın ilahi kelam oluşunun belagat ve mana yönünden izahı."
+        }
+      },
+      {
+        "icon": "sun",
+        "title": {
+          "tr": "Tefekkür"
+        },
+        "text": {
+          "tr": "Kâinatı, Allah'ın isimlerini gösteren anlamlı bir kitap gibi okumak."
+        }
+      },
+      {
+        "icon": "mosque",
+        "title": {
+          "tr": "İbadet ve ahlak"
+        },
+        "text": {
+          "tr": "Namaz, dua, ihlas, şükür ve kardeşlik üzerine dersler."
+        }
+      },
+      {
+        "icon": "lamp",
+        "title": {
+          "tr": "Teselli ve ümit"
+        },
+        "text": {
+          "tr": "Hastalara, yaşlılara ve gençlere hitap eden, ümit veren risaleler."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "tr": "Hizmet rehberi"
+        },
+        "text": {
+          "tr": "İman hizmetinde ihlas, sadakat ve ittifakın esasları."
+        }
+      }
+    ],
+    "bioMarkdown": {
+      "tr": "1877'de Bitlis'in Hizan ilçesine bağlı Nurs köyünde doğdu. Genç yaşta medrese ilimlerinde gösterdiği üstün kabiliyet sebebiyle \"zamanın eşsizi\" anlamına gelen Bediüzzaman lakabıyla anıldı.\n\nHayatını iman hakikatlerinin anlatılmasına adadı; sürgün ve hapis yıllarında da yazmayı sürdürdü. 23 Mart 1960'ta Urfa'da vefat etti."
+    },
+    "lifeEvents": [
+      {
+        "year": "1877",
+        "text": {
+          "tr": "Bitlis Hizan'a bağlı Nurs köyünde doğdu"
+        }
+      },
+      {
+        "year": "1907",
+        "text": {
+          "tr": "İstanbul'a geldi; Doğu'da bir üniversite kurulması teklifini sundu"
+        }
+      },
+      {
+        "year": "1911",
+        "text": {
+          "tr": "Şam Emevi Camii'nde Hutbe-i Şâmiye'yi irad etti"
+        }
+      },
+      {
+        "year": "1916",
+        "text": {
+          "tr": "Birinci Dünya Savaşı'nda Ruslara esir düştü"
+        }
+      },
+      {
+        "year": "1926",
+        "text": {
+          "tr": "Barla'ya sürgün edildi; Risale-i Nur'u yazmaya başladı"
+        }
+      },
+      {
+        "year": "1960",
+        "text": {
+          "tr": "23 Mart'ta Urfa'da vefat etti"
+        }
+      }
+    ],
+    "historyLead": {
+      "tr": "Elle yazılan nüshalardan matbaa baskılarına, Risale-i Nur'un yolculuğu."
+    },
+    "history": [
+      {
+        "years": "1926",
+        "place": {
+          "tr": "Barla"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Yazılış başlıyor"
+        },
+        "text": {
+          "tr": "Sürgün edildiği Barla'da yazmaya başladı; Sözler ve Mektubat bu yıllarda yazıldı. Risaleler talebelerce elle yazılarak çoğaltıldı."
+        }
+      },
+      {
+        "years": "1935–1943",
+        "place": {
+          "tr": "Eskişehir · Kastamonu"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Hapis ve sürgün yılları"
+        },
+        "text": {
+          "tr": "Eskişehir'de on bir ay hapis yattı; ardından gönderildiği Kastamonu'da yazmayı ve talebeleriyle yazışmayı sürdürdü."
+        }
+      },
+      {
+        "years": "1943–1944",
+        "place": {
+          "tr": "Denizli"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Beraat kararı"
+        },
+        "text": {
+          "tr": "126 talebesiyle birlikte yargılandı; mahkeme 16 Haziran 1944'te beraat kararı verdi."
+        }
+      },
+      {
+        "years": "1944–1947",
+        "place": {
+          "tr": "Emirdağ"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Teksirle çoğaltma"
+        },
+        "text": {
+          "tr": "Emirdağ'a gönderildi. 1946'dan itibaren risaleler Isparta ve İnebolu'da teksir makineleriyle de çoğaltıldı."
+        }
+      },
+      {
+        "years": "1948–1949",
+        "place": {
+          "tr": "Afyon"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Yeniden yargılanma"
+        },
+        "text": {
+          "tr": "Yaklaşık yirmi ay cezaevinde kaldı; verilen hüküm 1949'da bozuldu."
+        }
+      },
+      {
+        "years": "1951–1952",
+        "place": {
+          "tr": "İstanbul"
+        },
+        "icon": "pin",
+        "title": {
+          "tr": "Latin harfleriyle ilk baskılar"
+        },
+        "text": {
+          "tr": "Gençlik Rehberi Latin harfleriyle basıldı; açılan dava 1952'de beraatle sonuçlandı."
+        }
+      },
+      {
+        "years": "1956–1957",
+        "place": {
+          "tr": "Külliyat"
+        },
+        "icon": "book",
+        "title": {
+          "tr": "Eserler basılıyor"
+        },
+        "text": {
+          "tr": "Afyon mahkemesi 1956'da beraat kararı verdi. Sözler, Mektubat ve Lem'alar aynı yıl; Şuâlar ve Lâhikalar 1957'de basıldı."
+        }
+      },
+      {
+        "years": "Bugün",
+        "place": {
+          "tr": "Birçok dilde"
+        },
+        "icon": "globe",
+        "title": {
+          "tr": "Dünyada okunuyor"
+        },
+        "text": {
+          "tr": "Risale-i Nur birçok dile çevrildi; İngilizcede Şükran Vahide'nin, Arapçada İhsan Kasım Salihi'nin çevirileri yaygındır."
+        }
+      }
+    ],
+    "sourcesNote": {
+      "tr": "Kaynak: TDV İslâm Ansiklopedisi, “Said Nursî” ve “Risâle” maddeleri; Kültür ve Turizm Bakanlığı."
+    },
+    "startersTip": {
+      "tr": "Önerimiz: İlk okumayı bir derste, birlikte yapın. Kitapları nereden edinebileceğinizi medrese sorumlularımıza sorabilirsiniz."
+    },
+    "joinSteps": [
+      {
+        "title": {
+          "tr": "Birlikte okuma"
+        },
+        "text": {
+          "tr": "Derslerde metin yüksek sesle, dikkatle ve sırasıyla okunur."
+        }
+      },
+      {
+        "title": {
+          "tr": "Müzakere"
+        },
+        "text": {
+          "tr": "Okunan bölüm; sorular, açıklamalar ve örneklerle birlikte anlaşılır."
+        }
+      },
+      {
+        "title": {
+          "tr": "Hayata yansıtma"
+        },
+        "text": {
+          "tr": "Anlaşılan hakikatler ibadet, ahlak ve kardeşlikle gündelik hayata taşınır."
+        }
+      }
+    ],
+    "meta": {
+      "description": {
+        "tr": "Risale-i Nur'u ilk kez tanıyacaklar için: nedir, ne içerir, Bediüzzaman Said Nursî, nasıl yazıldı ve yayıldı, başlıca eserler ve nereden başlamalı."
+      }
+    },
+    "translationStatus": {
+      "tr": "tamam"
+    }
+  }
+}

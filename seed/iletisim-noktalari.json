@@ -1,0 +1,173 @@
+{
+  "_not": "6 kayıt × bölgeleri = 18 program-bölge birleşiminin hepsini karşılar. `seedKey` gizli bir alandır; seed betiği kaydı bununla bulur ve kayıt programlarının `defaultContact` bağlantısını kurar. Yer tutucular vakıftan gelecek bilgilerle değiştirilir; yayın onayı alınmadan `publishConsent` kapatılmalıdır.",
+  "kayitlar": [
+    {
+      "seedKey": "kuran-merkez",
+      "role": {
+        "tr": "Kur'an-ı Kerim kayıt sorumlusu"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "kuran"
+      ],
+      "regions": [
+        "merkez"
+      ],
+      "areaText": {
+        "tr": "Battalgazi ve Yeşilyurt"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 1
+    },
+    {
+      "seedKey": "kuran-ilceler",
+      "role": {
+        "tr": "İlçe Kur'an-ı Kerim sorumlusu"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "kuran"
+      ],
+      "regions": [
+        "darende",
+        "akcadag",
+        "dogansehir",
+        "hekimhan",
+        "diger"
+      ],
+      "areaText": {
+        "tr": "İlçe medreseleri"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 2
+    },
+    {
+      "seedKey": "universite-merkez",
+      "role": {
+        "tr": "Üniversite programı sorumlusu"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "universite"
+      ],
+      "regions": [
+        "merkez"
+      ],
+      "areaText": {
+        "tr": "Battalgazi ve Yeşilyurt"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 3
+    },
+    {
+      "seedKey": "universite-ilceler",
+      "role": {
+        "tr": "Üniversite programı · ilçeler"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "universite"
+      ],
+      "regions": [
+        "darende",
+        "akcadag",
+        "dogansehir",
+        "hekimhan",
+        "diger"
+      ],
+      "areaText": {
+        "tr": "İlçelerde okuyan öğrenciler"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 4
+    },
+    {
+      "seedKey": "lise-merkez",
+      "role": {
+        "tr": "Lise programı sorumlusu"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "lise"
+      ],
+      "regions": [
+        "merkez"
+      ],
+      "areaText": {
+        "tr": "Battalgazi ve Yeşilyurt"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 5
+    },
+    {
+      "seedKey": "lise-ilceler",
+      "role": {
+        "tr": "Lise programı · ilçeler"
+      },
+      "personName": "[Ad Soyad]",
+      "publishConsent": true,
+      "programs": [
+        "lise"
+      ],
+      "regions": [
+        "darende",
+        "akcadag",
+        "dogansehir",
+        "hekimhan",
+        "diger"
+      ],
+      "areaText": {
+        "tr": "İlçelerdeki liseler"
+      },
+      "phone": "[Telefon]",
+      "whatsapp": "[WhatsApp]",
+      "hours": {
+        "tr": "[Görüşme saatleri]"
+      },
+      "messageTemplate": {
+        "tr": ""
+      },
+      "order": 6
+    }
+  ]
+}

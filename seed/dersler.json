@@ -1,0 +1,398 @@
+{
+  "_not": "`madrasa` medrese slug'ıdır. Haftalık derslerde `day` + `time`, aylıkta `date` + `time`, dönemlikte `startDate` (+ `endDate`), `timeText`, `durationText`, `placeText`. Hekimhan dersi normalde perşembedir; 29 Ekim 2026 istisnası onu cumaya taşır (tasarımdaki \"29 Ekim yerine\" notu). `featuredEvent` işaretliler Duyurular sayfasındaki \"Yaklaşan etkinlikler\"de görünür.",
+  "kayitlar": [
+    {
+      "slug": "mahalle-dersi-lemalar-merkez",
+      "title": {
+        "tr": "Mahalle Dersi: Lem'alar'dan Okumalar"
+      },
+      "type": "mahalle",
+      "period": "haftalik",
+      "day": "pzt",
+      "time": "19.30",
+      "madrasa": "merkez",
+      "book": {
+        "tr": "Lem'alar"
+      },
+      "teacher": "",
+      "image": "medrese.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "risale-i-nurda-iman-ve-ahlak",
+      "title": {
+        "tr": "Risale-i Nur'da İman ve Ahlak",
+        "ar": "الإيمان والأخلاق في رسائل النور"
+      },
+      "type": "umumi",
+      "period": "haftalik",
+      "day": "sal",
+      "time": "20.00",
+      "madrasa": "merkez",
+      "book": {
+        "tr": "Sözler · Yirmi Üçüncü Söz"
+      },
+      "teacher": "",
+      "image": "medrese.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "mahalle-dersi-sozler-yesilyurt",
+      "title": {
+        "tr": "Mahalle Dersi: Sözler'den Okumalar",
+        "ar": "قراءات من الكلمات"
+      },
+      "type": "mahalle",
+      "period": "haftalik",
+      "day": "car",
+      "time": "19.30",
+      "madrasa": "yesilyurt",
+      "book": {
+        "tr": "Sözler"
+      },
+      "teacher": "",
+      "image": "cami-mavi.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "genclik-bulusmasi-kitap-okuma-halkasi",
+      "title": {
+        "tr": "Gençlik Buluşması: Kitap Okuma Halkası",
+        "ar": "لقاء الشباب: حلقة قراءة"
+      },
+      "type": "genclik",
+      "period": "haftalik",
+      "day": "cum",
+      "time": "19.30",
+      "madrasa": "genclik",
+      "book": {
+        "tr": "Gençlik Rehberi"
+      },
+      "teacher": "",
+      "image": "kitaplar.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam",
+        "ar": "taslak"
+      }
+    },
+    {
+      "slug": "hekimhan-mahalle-dersi",
+      "title": {
+        "tr": "Hekimhan Mahalle Dersi"
+      },
+      "type": "mahalle",
+      "period": "haftalik",
+      "day": "per",
+      "time": "19.30",
+      "madrasa": "hekimhan",
+      "book": {
+        "tr": "Sözler"
+      },
+      "teacher": "",
+      "image": "gunes.webp",
+      "exceptions": [
+        {
+          "date": "2026-10-29",
+          "status": "moved",
+          "newDate": "2026-10-30",
+          "newTime": "19.30",
+          "note": {
+            "tr": "29 Ekim yerine"
+          }
+        }
+      ],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "kuran-i-kerim-tecvid-grubu",
+      "title": {
+        "tr": "Kur'an-ı Kerim: Tecvid Grubu"
+      },
+      "type": "kuran",
+      "period": "haftalik",
+      "day": "cmt",
+      "time": "10.00",
+      "madrasa": "merkez",
+      "book": {
+        "tr": "Kur'an-ı Kerim"
+      },
+      "teacher": "",
+      "image": "kutuphane.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "akcadag-koy-dersi",
+      "title": {
+        "tr": "Akçadağ Köy Dersi"
+      },
+      "type": "mahalle",
+      "period": "haftalik",
+      "day": "cmt",
+      "time": "14.00",
+      "madrasa": "akcadag",
+      "book": {
+        "tr": "Sözler"
+      },
+      "teacher": "",
+      "image": "minare.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "universiteliler-sabah-sohbeti",
+      "title": {
+        "tr": "Üniversiteliler Sabah Sohbeti"
+      },
+      "type": "genclik",
+      "period": "haftalik",
+      "day": "paz",
+      "time": "10.00",
+      "madrasa": "genclik",
+      "book": {
+        "tr": "Mesnevî-i Nuriye"
+      },
+      "teacher": "",
+      "image": "kitaplar.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "darende-umumi-dersi",
+      "title": {
+        "tr": "Darende Umumi Dersi"
+      },
+      "type": "umumi",
+      "period": "haftalik",
+      "day": "paz",
+      "time": "14.00",
+      "madrasa": "darende",
+      "book": {
+        "tr": "Şuâlar"
+      },
+      "teacher": "",
+      "image": "hizmet-3.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "aylik-umumi-ders-hasir-risalesi",
+      "title": {
+        "tr": "Aylık Umumi Ders: Haşir Risalesi"
+      },
+      "type": "umumi",
+      "period": "aylik",
+      "date": "2026-11-08",
+      "time": "14.00",
+      "madrasa": "merkez",
+      "book": {
+        "tr": "Sözler · Onuncu Söz"
+      },
+      "teacher": "",
+      "image": "kutuphane.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "universiteliler-kahvalti-ve-sohbet",
+      "title": {
+        "tr": "Üniversiteliler Kahvaltı ve Sohbet"
+      },
+      "type": "genclik",
+      "period": "aylik",
+      "date": "2026-11-15",
+      "time": "10.00",
+      "madrasa": "genclik",
+      "book": {
+        "tr": "Gençlik Rehberi"
+      },
+      "teacher": "",
+      "image": "kitaplar.webp",
+      "exceptions": [],
+      "featuredEvent": true,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "kuran-i-kerim-kis-donemi-acilisi",
+      "title": {
+        "tr": "Kur'an-ı Kerim Kış Dönemi Açılışı"
+      },
+      "type": "kuran",
+      "period": "aylik",
+      "date": "2026-11-22",
+      "time": "10.00",
+      "madrasa": "merkez",
+      "book": {
+        "tr": "Kur'an-ı Kerim"
+      },
+      "teacher": "",
+      "image": "kutuphane.webp",
+      "exceptions": [],
+      "featuredEvent": true,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "ilceler-bulusmasi-dogansehir",
+      "title": {
+        "tr": "İlçeler Buluşması: Doğanşehir"
+      },
+      "type": "mahalle",
+      "period": "aylik",
+      "date": "2026-11-29",
+      "time": "14.00",
+      "madrasa": "dogansehir",
+      "book": {
+        "tr": "Lem'alar"
+      },
+      "teacher": "",
+      "image": "dag-mavi.webp",
+      "exceptions": [],
+      "featuredEvent": true,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "kuran-i-kerim-egitimi-kis-donemi",
+      "title": {
+        "tr": "Kur'an-ı Kerim Eğitimi · Kış Dönemi"
+      },
+      "type": "kuran",
+      "period": "donemlik",
+      "startDate": "2026-11-22",
+      "timeText": {
+        "tr": "Hafta sonları"
+      },
+      "durationText": {
+        "tr": "12 hafta"
+      },
+      "madrasa": "merkez",
+      "placeText": {
+        "tr": "Merkez ve ilçe medreseleri"
+      },
+      "book": {
+        "tr": ""
+      },
+      "teacher": "",
+      "image": "kutuphane.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "yariyil-genclik-programi",
+      "title": {
+        "tr": "Yarıyıl Gençlik Programı"
+      },
+      "type": "genclik",
+      "period": "donemlik",
+      "startDate": "2027-01-25",
+      "timeText": {
+        "tr": "Yarıyıl tatili"
+      },
+      "durationText": {
+        "tr": "5 gün"
+      },
+      "madrasa": "genclik",
+      "placeText": {
+        "tr": "Malatya geneli"
+      },
+      "book": {
+        "tr": ""
+      },
+      "teacher": "",
+      "image": "kitaplar.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "slug": "bahar-donemi-ders-halkalari",
+      "title": {
+        "tr": "Bahar Dönemi Ders Halkaları"
+      },
+      "type": "umumi",
+      "period": "donemlik",
+      "startDate": "2027-03-01",
+      "timeText": {
+        "tr": "Haftalık"
+      },
+      "durationText": {
+        "tr": "Mart–Haziran"
+      },
+      "madrasa": "merkez",
+      "placeText": {
+        "tr": "Tüm ilçeler"
+      },
+      "book": {
+        "tr": ""
+      },
+      "teacher": "",
+      "image": "medrese.webp",
+      "exceptions": [],
+      "featuredEvent": false,
+      "active": true,
+      "translationStatus": {
+        "tr": "tamam"
+      },
+      "endDate": "2027-06-30"
+    }
+  ]
+}

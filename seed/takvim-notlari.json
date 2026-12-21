@@ -1,0 +1,15 @@
+{
+  "_not": "Programlar takviminde ilgili günün başlığına not kutusu ekler.",
+  "kayitlar": [
+    {
+      "seedKey": "cumhuriyet-bayrami-2026",
+      "date": "2026-10-29",
+      "title": {
+        "tr": "Cumhuriyet Bayramı"
+      },
+      "description": {
+        "tr": "Mahalle dersleri cuma gününe alındı"
+      }
+    }
+  ]
+}

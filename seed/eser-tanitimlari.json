@@ -1,0 +1,346 @@
+{
+  "_not": "Ana sayfadaki 5 cilt `showOnHome` işaretli eserlerdir (sıra: Sözler, Mektubat, Lem'alar, Şuâlar, Tarihçe-i Hayat). Onaylı ana sayfa görselindeki cilt renkleriyle uyum için Tarihçe-i Hayat `c5`, Asâ-yı Mûsâ `c8` yapılmıştır (Risale-i Nur ekranında bu ikisinin rengi yer değiştirmiş görünür). Tanıtımlar TDV İslâm Ansiklopedisi ve Kültür ve Turizm Bakanlığı kaynaklıdır; Risale-i Nur metninden alıntı içermez.",
+  "kayitlar": [
+    {
+      "seedKey": "eser-1",
+      "name": {
+        "tr": "Sözler"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Otuz üç “Söz”den oluşur; iman esaslarını gündelik hayattan temsillerle anlatır."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c1",
+      "highlight": false,
+      "showOnHome": true,
+      "order": 1,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-2",
+      "name": {
+        "tr": "Mektubat"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Çoğu, talebelerin sorularına cevap olarak yazılmış mektuplardan oluşur."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c2",
+      "highlight": false,
+      "showOnHome": true,
+      "order": 2,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-3",
+      "name": {
+        "tr": "Lem'alar"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Hastalar ve İhtiyarlar risaleleri gibi teselli ve ümit veren risaleleri içerir."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c3",
+      "highlight": false,
+      "showOnHome": true,
+      "order": 3,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-4",
+      "name": {
+        "tr": "Şuâlar"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Âyetü'l-Kübrâ başta olmak üzere tefekkür ve iman üzerine risaleler."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c4",
+      "highlight": false,
+      "showOnHome": true,
+      "order": 4,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-5",
+      "name": {
+        "tr": "Asâ-yı Mûsâ"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "İman hakikatlerine dair seçilmiş bölümlerden oluşan eser."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c8",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 5,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-6",
+      "name": {
+        "tr": "Mesnevî-i Nuriye"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Aslı Arapça; 1921–1923'te yazılan, tevhid ve marifetullah üzerine kısa risaleler."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c6",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 6,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-7",
+      "name": {
+        "tr": "İşârâtü'l-İ'câz"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Aslı Arapça; Fâtiha ile Bakara'nın ilk otuz üç âyetinin, cephede yazılan tefsiri."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c7",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 7,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-8",
+      "name": {
+        "tr": "Tarihçe-i Hayat"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Bediüzzaman'ın hayatını mektup ve belgelerle anlatan, 1958'de basılan eser."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c5",
+      "highlight": false,
+      "showOnHome": true,
+      "order": 8,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "eser-9",
+      "name": {
+        "tr": "Lâhikalar"
+      },
+      "kind": "eser",
+      "placeInCollection": {
+        "tr": ""
+      },
+      "description": {
+        "tr": "Barla, Kastamonu ve Emirdağ dönemlerinde talebelerle yapılan yazışmalar."
+      },
+      "audience": {
+        "tr": ""
+      },
+      "coverColor": "c9",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 9,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "baslangic-10",
+      "name": {
+        "tr": "Haşir Risalesi"
+      },
+      "kind": "baslangic",
+      "placeInCollection": {
+        "tr": "Sözler · Onuncu Söz"
+      },
+      "description": {
+        "tr": "Ahiretin varlığını akla ve kalbe yakın delillerle anlatır. Risale-i Nur'un ilk yazılan risalelerindendir; birçok okurun ilk kitabıdır."
+      },
+      "audience": {
+        "tr": "İlk adım için"
+      },
+      "audienceIcon": "lamp",
+      "coverColor": "c1",
+      "highlight": true,
+      "showOnHome": false,
+      "order": 10,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "baslangic-11",
+      "name": {
+        "tr": "Gençlik Rehberi"
+      },
+      "kind": "baslangic",
+      "placeInCollection": {
+        "tr": "Çeşitli risalelerden derleme"
+      },
+      "description": {
+        "tr": "Gençlere hitap eden bölümlerden derlenmiş, kısa ve akıcı bir başlangıç kitabı."
+      },
+      "audience": {
+        "tr": "Gençler için"
+      },
+      "audienceIcon": "grad",
+      "coverColor": "c2",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 11,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "baslangic-12",
+      "name": {
+        "tr": "Âyetü'l-Kübrâ"
+      },
+      "kind": "baslangic",
+      "placeInCollection": {
+        "tr": "Şuâlar · Yedinci Şuâ"
+      },
+      "description": {
+        "tr": "Kâinatı dolaşan bir yolcunun tefekkürüyle Allah'ın varlığını ve birliğini anlatır."
+      },
+      "audience": {
+        "tr": "Derinleşmek için"
+      },
+      "audienceIcon": "star",
+      "coverColor": "c4",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 12,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "baslangic-13",
+      "name": {
+        "tr": "Hastalar Risalesi"
+      },
+      "kind": "baslangic",
+      "placeInCollection": {
+        "tr": "Lem'alar · Yirmi Beşinci Lem'a"
+      },
+      "description": {
+        "tr": "Hastalığa sabır ve ümit penceresinden bakan, teselli veren bir risale."
+      },
+      "audience": {
+        "tr": "Hastalara"
+      },
+      "audienceIcon": "user",
+      "coverColor": "c3",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 13,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    },
+    {
+      "seedKey": "baslangic-14",
+      "name": {
+        "tr": "İhtiyarlar Risalesi"
+      },
+      "kind": "baslangic",
+      "placeInCollection": {
+        "tr": "Lem'alar · Yirmi Altıncı Lem'a"
+      },
+      "description": {
+        "tr": "Yaşlılığı ümit ve rahmet penceresinden anlatan, yaşlılara hitap eden risale."
+      },
+      "audience": {
+        "tr": "Yaşlılara"
+      },
+      "audienceIcon": "users",
+      "coverColor": "c3",
+      "highlight": false,
+      "showOnHome": false,
+      "order": 14,
+      "_status": "published",
+      "translationStatus": {
+        "tr": "tamam"
+      }
+    }
+  ]
+}

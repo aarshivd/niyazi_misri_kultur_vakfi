@@ -1,0 +1,199 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+# Test veritabanını kullanan adımlar (bütünleşik, panel, dayanıklılık, üretim paneli) veriyi sıfırlar: her iş KENDİ Postgres servisinde koşar, bu yüzden işler birbirini
+# bozmaz; aynı iş içindeki adımlar SIRAYLA çalışır (docs/10 → "Test sunucusu").
+env:
+  # push test şemasını kursun diye geliştirme kipi
+  APP_ENV: development
+  DATABASE_URI_TEST: postgres://niyazimisri:niyazimisri@localhost:5432/niyazimisri_test
+  PAYLOAD_SECRET: ci-icin-sahte-gizli-anahtar-ci-icin-sahte-gizli-anahtar
+  CRON_SECRET: ci-icin-sahte-cron-anahtari
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    services:
+      postgres: &postgres
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: niyazimisri
+          POSTGRES_PASSWORD: niyazimisri
+          POSTGRES_DB: niyazimisri_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U niyazimisri -d niyazimisri_test"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+      # İçerik kuralları: dil dosyaları ve seed (sunucu gerekmez).
+      - run: node scripts/denetle/icerik.ts --statik
+      # Bilinen yüksek/kritik güvenlik açığı kalmamalı.
+      - run: pnpm audit --audit-level high
+      # Derleme veritabanına bağlanmamalı: DATABASE_URI bilerek tanımlı değil.
+      - run: pnpm build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: derleme
+          path: .next
+          include-hidden-files: true
+          retention-days: 1
+
+  # Uçtan uca (masaüstü, telefon, iOS/WebKit), erişilebilirlik (axe), klavye, güvenlik ve tema matrisi: `start:test` sunucusuna karşı.
+  uctan-uca:
+    needs: kontrol
+    runs-on: ubuntu-latest
+    services:
+      postgres: *postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: derleme
+          path: .next
+      - run: pnpm exec playwright install --with-deps chromium webkit
+      - run: pnpm seed --reset && pnpm seed --gorsel-test
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      # Panelden yayınlama yapan testler (sira zinciri, kabuk-tema) git dışı tests/.yonetici.json ister; CI'da atlanmaz, dosya yoksa BAŞARISIZ olur (testlerde `!process.env.CI &&`).
+      - run: pnpm test:yonetici
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - run: pnpm test:e2e
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uctan-uca-rapor
+          path: |
+            test-results/playwright
+            test-results/tema
+          if-no-files-found: ignore
+
+  # Tasarımla yan yana karşılaştırma; rapor ve görüntüler yapıt olarak yüklenir.
+  gorsel:
+    needs: kontrol
+    runs-on: ubuntu-latest
+    services:
+      postgres: *postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: derleme
+          path: .next
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm seed --reset && pnpm seed --gorsel-test
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - run: pnpm test:visual
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gorsel-rapor
+          path: test-results/visual
+          if-no-files-found: ignore
+
+  # Çalışan uygulamanın yanıtlarında içerik kuralları ve konum sızıntısı, yer tutucu raporu, Lighthouse (telefon).
+  denetim:
+    needs: kontrol
+    runs-on: ubuntu-latest
+    services:
+      postgres: *postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: derleme
+          path: .next
+      - run: pnpm seed --reset && pnpm seed --gorsel-test
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - run: pnpm denetle:icerik
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      # `konum` hız sınırı sayaçlarını kullanır; her denetim kendi sunucusunu açıp kapattığı için sayaçlar sıfırlanır.
+      - run: pnpm denetle:konum
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - run: pnpm denetle:yer-tutucu
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+      - run: pnpm denetle:performans
+        env:
+          DATABASE_URI: ${{ env.DATABASE_URI_TEST }}
+          CHROME_PATH: /usr/bin/google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: denetim-rapor
+          path: test-results/lighthouse
+          if-no-files-found: ignore
+
+  # Panel, dayanıklılık ve üretim paneli aynı test veritabanını sıfırlar: tek işte, SIRAYLA (docs/10).
+  panel:
+    needs: kontrol
+    runs-on: ubuntu-latest
+    services:
+      postgres: *postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: derleme
+          path: .next
+      - run: pnpm exec playwright install --with-deps chromium
+      # Bütünleşik testler (`pnpm test`, `kontrol` işinde) kendi servisinde koşar; burada yalnızca bu üç komut aynı veritabanını sırayla kullanır.
+      - run: pnpm test:panel
+      - run: pnpm test:dayaniklilik
+      - run: pnpm test:panel:uretim
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: panel-rapor
+          path: |
+            test-results/playwright
+            test-results/dayaniklilik
+          if-no-files-found: ignore

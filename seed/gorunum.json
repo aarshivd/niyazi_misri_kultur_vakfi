@@ -1,0 +1,123 @@
+{
+  "_not": "Görünüm ve düzen tekil kaydı (docs/12-yonetim-paneli.md → \"Görünüm ve düzen\"; alanlar docs/06). Görseller medya dosya adıdır (medya.json). `position: tasarim` = reference.css'teki konum (görsel testler bunu karşılaştırır); başka görsel seçilince `odak` olur. `theme`: zumrut | lacivert | komur; `heroTone`: gunbatimi | mavisaat (design/temalar.css). `homeSections` ana gösterimden sonraki 7 bölümün sırası ve görünürlüğüdür; kayit, dersler ve medreseler kapatılamaz; ilk görünür bölüm koyu olmalıdır. `footerLinks` satırlarında `label` yoktur: yazı adresten otomatik gelir (src/lib/adresler.ts → arayüz metni), böylece beş dilde çevrilmiş olur. Marka yazısı arayüz metnidir (`brand.line1`, `brand.line2`). Bu dosya src/lib/varsayilanlar.ts ile aynı tutulur (\"Varsayılana dön\").",
+  "veri": {
+    "logo": "amblem.svg",
+    "showBrandText": true,
+    "appIcon": "uygulama-simgesi-512.png",
+    "shareImage": "paylasim-1200x630.png",
+    "theme": "zumrut",
+    "heroTone": "gunbatimi",
+    "hero": {
+      "image": "hero-malatya.webp",
+      "position": "tasarim",
+      "overlay": 60
+    },
+    "pageImages": {
+      "aboutHero": {
+        "image": "hero-mavi.webp",
+        "position": "tasarim"
+      },
+      "programsHero": {
+        "image": "hero-mavi.webp",
+        "position": "tasarim"
+      },
+      "madrasasHero": {
+        "image": "hero-malatya.webp",
+        "position": "tasarim"
+      },
+      "registrationHero": {
+        "image": "hero-malatya.webp",
+        "position": "tasarim"
+      },
+      "risaleImage": {
+        "image": "kutuphane.webp",
+        "position": "tasarim"
+      },
+      "homeLessonsImage": {
+        "image": "hero-mavi.webp",
+        "position": "tasarim"
+      },
+      "filmImage": {
+        "image": "film.webp",
+        "position": "tasarim"
+      },
+      "bandImage": {
+        "image": "gunbatimi.webp",
+        "position": "tasarim"
+      },
+      "registrationCtaImage": {
+        "image": "medrese.webp",
+        "position": "tasarim"
+      }
+    },
+    "homeSections": [
+      {
+        "section": "risale",
+        "visible": true
+      },
+      {
+        "section": "kayit",
+        "visible": true
+      },
+      {
+        "section": "dersler",
+        "visible": true
+      },
+      {
+        "section": "hizmetler",
+        "visible": true
+      },
+      {
+        "section": "medreseler",
+        "visible": true
+      },
+      {
+        "section": "akis",
+        "visible": true
+      },
+      {
+        "section": "vecize",
+        "visible": true
+      }
+    ],
+    "footerLinks": {
+      "about": [
+        {
+          "href": "/vakfimiz#tarihce"
+        },
+        {
+          "href": "/vakfimiz#neler"
+        },
+        {
+          "href": "/vakfimiz#yonetim"
+        },
+        {
+          "href": "/risale-i-nur"
+        },
+        {
+          "href": "/duyurular"
+        }
+      ],
+      "programs": [
+        {
+          "href": "/programlar"
+        },
+        {
+          "href": "/programlar?tur=kuran"
+        },
+        {
+          "href": "/programlar?tur=genclik"
+        },
+        {
+          "href": "/medreseler"
+        },
+        {
+          "href": "/kayit-ve-iletisim"
+        }
+      ]
+    },
+    "translationStatus": {
+      "tr": "tamam"
+    }
+  }
+}

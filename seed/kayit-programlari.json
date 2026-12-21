@@ -1,0 +1,98 @@
+{
+  "_not": "Son başvuru metinleri (ör. \"15 Kasım 2026 Pazar, saat 23.59\") `deadline` alanından seçili dilde biçimlenir. Ana sayfa kayıt kartında Kur'an-ı Kerim tasarımdaki gibi ilk sekmedir. Üniversite ve Lise kayıt sonu tarihleri 23.59 kabul edilmiştir. `defaultContact` iletişim noktası anahtarıdır.",
+  "kayitlar": [
+    {
+      "key": "kuran",
+      "tabLabel": {
+        "tr": "Kur'an-ı Kerim"
+      },
+      "title": {
+        "tr": "Kur'an-ı Kerim Eğitimi",
+        "ar": "تعليم القرآن الكريم"
+      },
+      "subtitle": {
+        "tr": "Kış dönemi · Hafta sonu grupları · Merkez ve ilçe medreseleri"
+      },
+      "status": "open",
+      "statusText": {
+        "tr": "Kayıtlar açık",
+        "ar": "التسجيل مفتوح"
+      },
+      "statusTone": "green",
+      "deadline": "2026-11-15T23:59:00+03:00",
+      "stamp": {
+        "tr": "Müftülük iş birliğiyle"
+      },
+      "image": "medrese.webp",
+      "showHousingItem": false,
+      "showParentItem": false,
+      "registrationNote": {
+        "tr": "Kayıt için bölgenizdeki sorumluya WhatsApp'tan yazmanız ya da onu aramanız yeterlidir."
+      },
+      "defaultContact": "kuran-merkez",
+      "order": 1
+    },
+    {
+      "key": "universite",
+      "tabLabel": {
+        "tr": "Üniversite"
+      },
+      "title": {
+        "tr": "Üniversite Öğrenci Programı",
+        "ar": "برنامج طلاب الجامعة"
+      },
+      "subtitle": {
+        "tr": "Haftalık dersler, kitap okuma, programlar ve etkinlikler · Barınma ihtiyacı için bizimle iletişime geçin"
+      },
+      "status": "open",
+      "statusText": {
+        "tr": "Başvurular açık",
+        "ar": "التسجيل مفتوح"
+      },
+      "statusTone": "green",
+      "deadline": "2026-11-30T23:59:00+03:00",
+      "stamp": {
+        "tr": "2026–2027 dönemi"
+      },
+      "image": "medrese.webp",
+      "showHousingItem": true,
+      "showParentItem": false,
+      "registrationNote": {
+        "tr": "Barınma ihtiyacınızı kayıt görüşmesinde belirtebilirsiniz."
+      },
+      "defaultContact": "universite-merkez",
+      "order": 2
+    },
+    {
+      "key": "lise",
+      "tabLabel": {
+        "tr": "Lise"
+      },
+      "title": {
+        "tr": "Lise Gençlik Programı",
+        "ar": "برنامج طلاب الثانوية"
+      },
+      "subtitle": {
+        "tr": "Hafta sonu dersler, kitap okuma, etüt ve etkinlikler · Barınma ihtiyacı için bizimle iletişime geçin"
+      },
+      "status": "open",
+      "statusText": {
+        "tr": "Veli onayıyla",
+        "ar": "بحضور ولي الأمر"
+      },
+      "statusTone": "warm",
+      "deadline": "2026-11-22T23:59:00+03:00",
+      "stamp": {
+        "tr": "Veli onayıyla"
+      },
+      "image": "medrese.webp",
+      "showHousingItem": false,
+      "showParentItem": true,
+      "registrationNote": {
+        "tr": "Lise programında kayıt görüşmesini öğrencinin velisi yapar."
+      },
+      "defaultContact": "lise-merkez",
+      "order": 3
+    }
+  ]
+}

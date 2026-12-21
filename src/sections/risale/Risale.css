@@ -1,0 +1,193 @@
+/* Risale-i Nur sayfası · pseudo-öğeli parçalar. Kaynak: design/reference.css `.harch` (426-427, 778, 797), `.vtl` (447-457), `.htl`/`.hi` (1099-1115, 1140-1143, 1159-1170).
+   Mobil öncelikli: öntanımlı telefon, ≥701 px tablet/masaüstü, ≥1101 px geniş masaüstü. Yönler mantıksaldır (Arapçada çizelgeler aynalanır). */
+
+/* ---- .harch: kemer köşeli kütüphane görseli ---- */
+.risale-kemer {
+  position: relative;
+  height: 200px;
+  border-radius: 160px 160px 20px 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+}
+.risale-kemer::after {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 150px 150px 14px 14px;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 50%, transparent);
+  pointer-events: none;
+}
+@media (min-width: 701px) {
+  .risale-kemer {
+    height: 340px;
+    max-width: 420px;
+    border-radius: 240px 240px 26px 26px;
+  }
+  .risale-kemer::after {
+    border-radius: 230px 230px 18px 18px;
+  }
+}
+@media (min-width: 1101px) {
+  .risale-kemer {
+    height: 440px;
+    max-width: none;
+  }
+}
+
+/* ---- .vtl: dikey çizelge (Bediüzzaman · hayatından önemli tarihler), koyu zeminde altın ---- */
+.risale-vtl {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding-inline-start: 34px;
+}
+.risale-vtl::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 9px;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: linear-gradient(180deg, var(--color-gold), color-mix(in srgb, var(--color-gold) 15%, transparent));
+}
+.risale-vtl li {
+  position: relative;
+  padding-block: 14px;
+}
+.risale-vtl li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -30px;
+  top: 20px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--color-night);
+  border: 2px solid var(--color-gold);
+}
+.risale-vtl li:last-child::before {
+  background: var(--color-gold);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--color-gold) 28%, transparent);
+}
+
+/* ---- .htl: tarihçe. Telefonda tek sütun ve solda çizgi; ≥701 px'te ortada çizgi, kartlar iki yana dağılır ---- */
+.risale-htl {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 12px;
+  padding-inline-start: 26px;
+}
+.risale-htl::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    var(--color-gold-ink) 0%,
+    color-mix(in srgb, var(--color-gold-ink) 50%, transparent) 75%,
+    color-mix(in srgb, var(--color-gold-ink) 8%, transparent)
+  );
+}
+.risale-hi {
+  position: relative;
+}
+.risale-hi::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -24px;
+  top: 22px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--color-mist);
+  border: 2px solid var(--color-gold-ink);
+}
+.risale-hi:last-child::before {
+  background: var(--color-gold);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--color-gold) 30%, transparent);
+}
+/* Telefonda ilk üç durak görünür; kalanlar "Tüm tarihçeyi göster" ile açılır. JavaScript yokken (scripting: none) hepsi görünür. */
+@media (max-width: 700px) and (scripting: enabled) {
+  .risale-hi.risale-ek {
+    display: none;
+  }
+  .group\/ack[data-acik] .risale-hi.risale-ek {
+    display: block;
+  }
+}
+@media (min-width: 701px) {
+  .risale-htl {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 72px;
+    row-gap: 24px;
+    align-items: start;
+    padding-inline-start: 0;
+    padding-bottom: 100px;
+  }
+  .risale-htl::before {
+    inset-inline-start: 50%;
+    margin-inline-start: -0.5px;
+  }
+  .risale-hi:nth-child(even) {
+    transform: translateY(100px);
+  }
+  .risale-hi::before {
+    top: 31px;
+    width: 13px;
+    height: 13px;
+  }
+  .risale-hi::after {
+    content: '';
+    position: absolute;
+    top: 37px;
+    width: 29px;
+    height: 1px;
+    background: color-mix(in srgb, var(--color-gold-ink) 45%, transparent);
+  }
+  .risale-hi:nth-child(odd)::before {
+    inset-inline: auto -42.5px;
+  }
+  .risale-hi:nth-child(odd)::after {
+    inset-inline: auto -29px;
+  }
+  .risale-hi:nth-child(even)::before {
+    inset-inline: -42.5px auto;
+  }
+  .risale-hi:nth-child(even)::after {
+    inset-inline: -29px auto;
+  }
+}
+@media (min-width: 1101px) {
+  .risale-htl {
+    column-gap: 112px;
+  }
+  .risale-hi::after {
+    width: 49px;
+  }
+  .risale-hi:nth-child(odd)::before {
+    inset-inline: auto -62.5px;
+  }
+  .risale-hi:nth-child(odd)::after {
+    inset-inline: auto -49px;
+  }
+  .risale-hi:nth-child(even)::before {
+    inset-inline: -62.5px auto;
+  }
+  .risale-hi:nth-child(even)::after {
+    inset-inline: -49px auto;
+  }
+}
+
+/* Telefonda kapanan liste (Bediüzzaman · hayat çizelgesi). Kapsayıcıda `data-acik` (components/ui/AcKapa) varken açık; JavaScript yokken (scripting: none) hep açık. */
+@media (max-width: 700px) and (scripting: enabled) {
+  .risale-kapanir {
+    display: none;
+  }
+  .group\/ack[data-acik] .risale-kapanir {
+    display: grid;
+  }
+}
